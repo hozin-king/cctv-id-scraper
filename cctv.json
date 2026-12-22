@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-21T22:37:45+07:00",
- "total_kamera": 6937,
+ "updated_at": "2026-12-22T07:43:30+07:00",
+ "total_kamera": 6974,
  "sumber_gagal": [
   "Kemenhub: tidak bisa dijangkau",
   "Lewatmana: kamera offline (endpoint /camvidurl kosong)",
@@ -11,50 +11,50 @@
  ],
  "ringkasan": {
   "per_pulau": {
-   "Jawa": 4723,
-   "Sumatera": 1270,
-   "Kalimantan": 537,
-   "Sulawesi": 175,
-   "Bali": 103,
-   "Nusa Tenggara": 43,
+   "Jawa": 4761,
+   "Sumatera": 1263,
+   "Kalimantan": 540,
+   "Sulawesi": 174,
+   "Bali": 105,
+   "Nusa Tenggara": 45,
    "Papua": 40,
    "Maluku": 29,
    "Nasional": 17
   },
   "per_provinsi": {
-   "Jawa Barat": 1257,
-   "Jawa Timur": 1088,
-   "Jawa Tengah": 865,
-   "DI Yogyakarta": 659,
-   "DKI Jakarta": 650,
-   "Sumatera Utara": 319,
+   "Jawa Barat": 1275,
+   "Jawa Timur": 1092,
+   "Jawa Tengah": 871,
+   "DI Yogyakarta": 671,
+   "DKI Jakarta": 649,
+   "Sumatera Utara": 320,
    "Kalimantan Timur": 266,
    "Sumatera Barat": 255,
-   "Banten": 204,
-   "Kalimantan Selatan": 152,
-   "Sumatera Selatan": 150,
+   "Banten": 203,
+   "Kalimantan Selatan": 156,
+   "Riau": 146,
+   "Sumatera Selatan": 143,
    "Aceh": 140,
-   "Riau": 121,
-   "Lampung": 112,
-   "Bali": 103,
-   "Sulawesi Selatan": 63,
+   "Bali": 105,
+   "Lampung": 83,
    "Kepulauan Riau": 61,
    "Jambi": 60,
-   "Kalimantan Barat": 54,
+   "Sulawesi Selatan": 60,
+   "Kalimantan Barat": 53,
    "Kalimantan Tengah": 50,
    "Sulawesi Utara": 42,
    "Papua": 40,
    "Nusa Tenggara Timur": 33,
+   "Bengkulu": 29,
    "Maluku": 29,
-   "Bengkulu": 26,
    "Kepulauan Bangka Belitung": 26,
    "Sulawesi Tengah": 23,
+   "Sulawesi Tenggara": 20,
    "Gorontalo": 18,
-   "Sulawesi Tenggara": 18,
    "Kalimantan Utara": 15,
    "Lintas Provinsi": 15,
+   "Nusa Tenggara Barat": 12,
    "Sulawesi Barat": 11,
-   "Nusa Tenggara Barat": 10,
    "Lainnya": 2
   }
  },
@@ -1732,6 +1732,39 @@
      "kategori": "pengadilan",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=badilag-liveapp-611864467645809666923318"
+    },
+    {
+     "nama": "PA. KEPAHIANG - KANTIN/MUSHOLA/HALAMAN PARKIR",
+     "lokasi": "PA. KEPAHIANG (Kabupaten Kepahiang)",
+     "stream": "https://pakepahiang.cctvbadilag2.my.id/401942PAKEPAHIANG/play.html?name=301585152235297219690789",
+     "lat": -3.651732,
+     "lon": 102.583291,
+     "tipe": "iframe",
+     "kategori": "pengadilan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=badilag-liveapp-301585152235297219690789"
+    },
+    {
+     "nama": "PA. KEPAHIANG - PTSP",
+     "lokasi": "PA. KEPAHIANG (Kabupaten Kepahiang)",
+     "stream": "https://pakepahiang.cctvbadilag2.my.id/401942PAKEPAHIANG/play.html?name=877246109764203973692642",
+     "lat": -3.651074,
+     "lon": 102.585319,
+     "tipe": "iframe",
+     "kategori": "pengadilan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=badilag-liveapp-877246109764203973692642"
+    },
+    {
+     "nama": "PA. KEPAHIANG - RUANG TUNGGU SIDANG",
+     "lokasi": "PA. KEPAHIANG (Kabupaten Kepahiang)",
+     "stream": "https://pakepahiang.cctvbadilag2.my.id/401942PAKEPAHIANG/play.html?name=383252353524081900644141",
+     "lat": -3.648804,
+     "lon": 102.58422,
+     "tipe": "iframe",
+     "kategori": "pengadilan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=badilag-liveapp-383252353524081900644141"
     },
     {
      "nama": "PA. LEBONG - KANTIN/MUSHOLA/HALAMAN PARKIR",
@@ -3721,33 +3754,11 @@
    ]
   },
   {
-   "nama": "Kota Metro",
+   "nama": "Kota Bandar Lampung",
    "pulau": "Sumatera",
    "provinsi": "Lampung",
    "sumber": "CCTV Nusantara",
    "kamera": [
-    {
-     "nama": "Bunderan 24, Tejo Agung",
-     "lokasi": "Bunderan 24, Tejo Agung, Kota Metro, Lampung",
-     "stream": "",
-     "lat": -5.1299066330444,
-     "lon": 105.32106064364,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=metro-bunderan-24-tejo-agung"
-    },
-    {
-     "nama": "Bunderan 29 Banjarsari",
-     "lokasi": "Bunderan 29 Banjarsari, Kota Metro, Lampung",
-     "stream": "",
-     "lat": -5.0942442939577,
-     "lon": 105.28365199211,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=metro-bunderan-29-banjarsari"
-    },
     {
      "nama": "CCTV Pantau Anak Krakatau - Sertung Selatan (IR Cam)",
      "lokasi": "Pulau Sertung Selatan (Kamera Termal Malam Hari)",
@@ -3802,105 +3813,6 @@
      "kategori": "gunung",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=volcano-krakatau-sertung-selatan"
-    },
-    {
-     "nama": "Depan Kantor Kesbang",
-     "lokasi": "Depan Kantor Kesbang, Kota Metro, Lampung",
-     "stream": "",
-     "lat": -5.1113733659649,
-     "lon": 105.30462143774,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=metro-depan-kantor-kesbang"
-    },
-    {
-     "nama": "Gapura Kota Metro",
-     "lokasi": "Gapura Kota Metro, Kota Metro, Lampung",
-     "stream": "",
-     "lat": -5.1417400854052,
-     "lon": 105.27314176516,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=metro-gapura-kota-metro"
-    },
-    {
-     "nama": "Halaman Kantor Pemda 1",
-     "lokasi": "Halaman Kantor Pemda 1, Kota Metro, Lampung",
-     "stream": "",
-     "lat": -5.1139670507258,
-     "lon": 105.30665418506,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=metro-halaman-kantor-pemda-1"
-    },
-    {
-     "nama": "JL. AH. Nasution 21",
-     "lokasi": "JL. AH. Nasution 21, Kota Metro, Lampung",
-     "stream": "",
-     "lat": -5.1085693903155,
-     "lon": 105.32958471297,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=metro-jl-ah-nasution-21"
-    },
-    {
-     "nama": "JL. Ki Hajar Dewantara",
-     "lokasi": "JL. Ki Hajar Dewantara",
-     "stream": "",
-     "lat": -5.11996317978,
-     "lon": 105.32772662895,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=metrokota-21"
-    },
-    {
-     "nama": "Jl. A.H. Nasution-Yosodadi",
-     "lokasi": "Jl. A.H. Nasution-Yosodadi, Kota Metro, Lampung",
-     "stream": "",
-     "lat": -5.1035931998282,
-     "lon": 105.33494246439,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=metro-jl-a-h-nasution-yosodadi"
-    },
-    {
-     "nama": "Jl. Ahmad Yani",
-     "lokasi": "Jl. Ahmad Yani, Kota Metro, Lampung",
-     "stream": "",
-     "lat": -5.118172713509,
-     "lon": 105.31517405986,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=metro-jl-ahmad-yani"
-    },
-    {
-     "nama": "Jl. Letjen Alamsyah, Damkar",
-     "lokasi": "Jl. Letjen Alamsyah, Damkar, Kota Metro, Lampung",
-     "stream": "",
-     "lat": -5.121348349274,
-     "lon": 105.30763994613,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=metro-jl-letjen-alamsyah-damkar"
-    },
-    {
-     "nama": "Masjid Taqwa",
-     "lokasi": "Masjid Taqwa, Kota Metro, Lampung",
-     "stream": "",
-     "lat": -5.1149783968072,
-     "lon": 105.30742531921,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=metro-masjid-taqwa"
     },
     {
      "nama": "PA. GEDONG TATAAN - KANTIN/MUSHOLA/HALAMAN PARKIR",
@@ -4033,39 +3945,6 @@
      "kategori": "pengadilan",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=badilag-liveapp-910374106199382410880001"
-    },
-    {
-     "nama": "PA. METRO - KANTIN/MUSHOLA/HALAMAN PARKIR",
-     "lokasi": "PA. METRO (Kota Metro)",
-     "stream": "https://pametro.cctvbadilag.my.id/402355PAMETRO/play.html?name=366091165248932838125601",
-     "lat": -5.115191,
-     "lon": 105.300347,
-     "tipe": "iframe",
-     "kategori": "pengadilan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=badilag-liveapp-366091165248932838125601"
-    },
-    {
-     "nama": "PA. METRO - PTSP",
-     "lokasi": "PA. METRO (Kota Metro)",
-     "stream": "https://pametro.cctvbadilag.my.id/402355PAMETRO/play.html?name=455287615836068164880866",
-     "lat": -5.115337,
-     "lon": 105.300648,
-     "tipe": "iframe",
-     "kategori": "pengadilan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=badilag-liveapp-455287615836068164880866"
-    },
-    {
-     "nama": "PA. METRO - RUANG TUNGGU SIDANG",
-     "lokasi": "PA. METRO (Kota Metro)",
-     "stream": "https://pametro.cctvbadilag.my.id/402355PAMETRO/play.html?name=895304506075535630930551",
-     "lat": -5.114742,
-     "lon": 105.301121,
-     "tipe": "iframe",
-     "kategori": "pengadilan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=badilag-liveapp-895304506075535630930551"
     },
     {
      "nama": "PA. SUKADANA - KANTIN/MUSHOLA/HALAMAN PARKIR",
@@ -4253,204 +4132,47 @@
      "kategori": "pengadilan",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=badilag-liveapp-579781889173943091899024"
+    }
+   ]
+  },
+  {
+   "nama": "Kota Metro",
+   "pulau": "Sumatera",
+   "provinsi": "Lampung",
+   "sumber": "CCTV Nusantara",
+   "kamera": [
+    {
+     "nama": "PA. METRO - KANTIN/MUSHOLA/HALAMAN PARKIR",
+     "lokasi": "PA. METRO (Kota Metro)",
+     "stream": "https://pametro.cctvbadilag.my.id/402355PAMETRO/play.html?name=366091165248932838125601",
+     "lat": -5.115191,
+     "lon": 105.300347,
+     "tipe": "iframe",
+     "kategori": "pengadilan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=badilag-liveapp-366091165248932838125601"
     },
     {
-     "nama": "Pasar Cendrawasih",
-     "lokasi": "Pasar Cendrawasih, Kota Metro, Lampung",
-     "stream": "",
-     "lat": -5.1118397712708,
-     "lon": 105.30500030518,
-     "tipe": "hls",
-     "kategori": "jalan",
+     "nama": "PA. METRO - PTSP",
+     "lokasi": "PA. METRO (Kota Metro)",
+     "stream": "https://pametro.cctvbadilag.my.id/402355PAMETRO/play.html?name=455287615836068164880866",
+     "lat": -5.115337,
+     "lon": 105.300648,
+     "tipe": "iframe",
+     "kategori": "pengadilan",
      "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=metro-pasar-cendrawasih"
+     "tautan": "https://cctvnusantara.com/embed?cam=badilag-liveapp-455287615836068164880866"
     },
     {
-     "nama": "Perbatasan Metro Punggur",
-     "lokasi": "Perbatasan Metro Punggur, Kota Metro, Lampung",
-     "stream": "",
-     "lat": -5.0812303129459,
-     "lon": 105.28390807813,
-     "tipe": "hls",
-     "kategori": "jalan",
+     "nama": "PA. METRO - RUANG TUNGGU SIDANG",
+     "lokasi": "PA. METRO (Kota Metro)",
+     "stream": "https://pametro.cctvbadilag.my.id/402355PAMETRO/play.html?name=895304506075535630930551",
+     "lat": -5.114742,
+     "lon": 105.301121,
+     "tipe": "iframe",
+     "kategori": "pengadilan",
      "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=metro-perbatasan-metro-punggur"
-    },
-    {
-     "nama": "Perempatan Radio Metropolis",
-     "lokasi": "Perempatan Radio Metropolis, Kota Metro, Lampung",
-     "stream": "",
-     "lat": -5.1172079366308,
-     "lon": 105.30765805593,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=metro-perempatan-radio-metropolis"
-    },
-    {
-     "nama": "Perempatan Taman Merdeka-Pertiwi",
-     "lokasi": "Perempatan Taman Merdeka-Pertiwi",
-     "stream": "",
-     "lat": -5.1150898933411,
-     "lon": 105.30899810791,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=metrokota-9"
-    },
-    {
-     "nama": "Persimpangan Taqwa-Dispusarda",
-     "lokasi": "Persimpangan Taqwa-Dispusarda",
-     "stream": "",
-     "lat": -5.1152501106262,
-     "lon": 105.30599975586,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=metrokota-7"
-    },
-    {
-     "nama": "Simpang Kampus",
-     "lokasi": "Simpang Kampus, Kota Metro, Lampung",
-     "stream": "",
-     "lat": -5.1193889014938,
-     "lon": 105.31958624174,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=metro-simpang-kampus"
-    },
-    {
-     "nama": "Simpang RSUD A. Yani",
-     "lokasi": "Simpang RSUD A. Yani, Kota Metro, Lampung",
-     "stream": "",
-     "lat": -5.1163968736582,
-     "lon": 105.30953759764,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=metro-simpang-rsud-a-yani"
-    },
-    {
-     "nama": "Simpang Taqwa & Rumah Dinas Walikota Metro",
-     "lokasi": "Simpang Taqwa & Rumah Dinas Walikota Metro, Kota Metro, Lampung",
-     "stream": "",
-     "lat": -5.1151766372196,
-     "lon": 105.3075266277,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=metro-simpang-taqwa-amp-rumah-dinas-walikota-metro"
-    },
-    {
-     "nama": "Sumur Bandung",
-     "lokasi": "Sumur Bandung",
-     "stream": "",
-     "lat": -5.115218461946,
-     "lon": 105.30438322545,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=metrokota-39"
-    },
-    {
-     "nama": "Taman Makam Pahlawan",
-     "lokasi": "Taman Makam Pahlawan",
-     "stream": "",
-     "lat": -5.1215000152588,
-     "lon": 105.29000091553,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=metrokota-26"
-    },
-    {
-     "nama": "Traffic Light BAPPEDA",
-     "lokasi": "Traffic Light BAPPEDA, Kota Metro, Lampung",
-     "stream": "",
-     "lat": -5.1140666007108,
-     "lon": 105.30751053444,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=metro-traffic-light-bappeda"
-    },
-    {
-     "nama": "Traffic Light Bata-Dominos",
-     "lokasi": "Traffic Light Bata-Dominos, Kota Metro, Lampung",
-     "stream": "",
-     "lat": -5.1140599250793,
-     "lon": 105.30200195312,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=metro-traffic-light-bata-dominos"
-    },
-    {
-     "nama": "Traffic Light Ganjar Agung",
-     "lokasi": "Traffic Light Ganjar Agung",
-     "stream": "",
-     "lat": -5.1295737908669,
-     "lon": 105.28439273388,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=metrokota-29"
-    },
-    {
-     "nama": "Traffic Light Kel. Metro",
-     "lokasi": "Traffic Light Kel. Metro",
-     "stream": "",
-     "lat": -5.1162760875761,
-     "lon": 105.30747528856,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=metrokota-11"
-    },
-    {
-     "nama": "Traffic Light Margorejo",
-     "lokasi": "Traffic Light Margorejo, Kota Metro, Lampung",
-     "stream": "",
-     "lat": -5.137227500802,
-     "lon": 105.30217722567,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=metro-traffic-light-margorejo"
-    },
-    {
-     "nama": "Traffic Light Polres-Imopuro",
-     "lokasi": "Traffic Light Polres-Imopuro",
-     "stream": "",
-     "lat": -5.1107936446881,
-     "lon": 105.30749529945,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=metrokota-13"
-    },
-    {
-     "nama": "Traffic Light Terminal 16c",
-     "lokasi": "Traffic Light Terminal 16c, Kota Metro, Lampung",
-     "stream": "",
-     "lat": -5.1380701065063,
-     "lon": 105.29699707031,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=metro-traffic-light-terminal-16c"
-    },
-    {
-     "nama": "Tugu Pena Metro",
-     "lokasi": "Tugu Pena Metro, Kota Metro, Lampung",
-     "stream": "",
-     "lat": -5.1139938069764,
-     "lon": 105.30662503162,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=metro-tugu-pena-metro"
+     "tautan": "https://cctvnusantara.com/embed?cam=badilag-liveapp-895304506075535630930551"
     }
    ]
   },
@@ -4750,6 +4472,50 @@
    "provinsi": "Riau",
    "sumber": "CCTV Nusantara",
    "kamera": [
+    {
+     "nama": "Depan MPP",
+     "lokasi": "Depan MPP, Kota Pekanbaru, Riau",
+     "stream": "",
+     "lat": 0.502,
+     "lon": 101.439877,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=pekanbaru-depan-mpp"
+    },
+    {
+     "nama": "Depan MPP 2",
+     "lokasi": "Depan MPP 2, Kota Pekanbaru, Riau",
+     "stream": "",
+     "lat": 0.502,
+     "lon": 101.439877,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=pekanbaru-depan-mpp-2"
+    },
+    {
+     "nama": "Hangtuah - Harapan Raya",
+     "lokasi": "Hangtuah - Harapan Raya, Kota Pekanbaru, Riau",
+     "stream": "",
+     "lat": 0.507377,
+     "lon": 101.439482,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=pekanbaru-hangtuah-harapan-raya"
+    },
+    {
+     "nama": "Lobak - Delima",
+     "lokasi": "Lobak - Delima, Kota Pekanbaru, Riau",
+     "stream": "",
+     "lat": 0.516271,
+     "lon": 101.441157,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=pekanbaru-lobak-delima"
+    },
     {
      "nama": "PA. BANGKINANG - KANTIN/MUSHOLA/HALAMAN PARKIR",
      "lokasi": "PA. BANGKINANG (Kabupaten Kampar)",
@@ -5114,6 +4880,226 @@
      "tautan": "https://cctvnusantara.com/embed?cam=badilag-liveapp-696686026728408660641787"
     },
     {
+     "nama": "Pasar Pagi",
+     "lokasi": "Pasar Pagi, Kota Pekanbaru, Riau",
+     "stream": "",
+     "lat": 0.502062,
+     "lon": 101.446787,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=pekanbaru-pasar-pagi"
+    },
+    {
+     "nama": "RTH Tunjuk Ajar",
+     "lokasi": "RTH Tunjuk Ajar, Kota Pekanbaru, Riau",
+     "stream": "",
+     "lat": 0.514356,
+     "lon": 101.432196,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=pekanbaru-rth-tunjuk-ajar"
+    },
+    {
+     "nama": "Riau - Kayu Manis",
+     "lokasi": "Riau - Kayu Manis, Kota Pekanbaru, Riau",
+     "stream": "",
+     "lat": 0.504263,
+     "lon": 101.441966,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=pekanbaru-riau-kayu-manis"
+    },
+    {
+     "nama": "Seberang MPP 1",
+     "lokasi": "Seberang MPP 1, Kota Pekanbaru, Riau",
+     "stream": "",
+     "lat": 0.502,
+     "lon": 101.439877,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=pekanbaru-seberang-mpp-1"
+    },
+    {
+     "nama": "Seberang MPP 2",
+     "lokasi": "Seberang MPP 2, Kota Pekanbaru, Riau",
+     "stream": "",
+     "lat": 0.502,
+     "lon": 101.439877,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=pekanbaru-seberang-mpp-2"
+    },
+    {
+     "nama": "Sembilang - Sekolah",
+     "lokasi": "Sembilang - Sekolah, Kota Pekanbaru, Riau",
+     "stream": "",
+     "lat": 0.507243,
+     "lon": 101.445104,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=pekanbaru-sembilang-sekolah"
+    },
+    {
+     "nama": "Sembilang - Sekolah 2",
+     "lokasi": "Sembilang - Sekolah 2, Kota Pekanbaru, Riau",
+     "stream": "",
+     "lat": 0.507243,
+     "lon": 101.445104,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=pekanbaru-sembilang-sekolah-2"
+    },
+    {
+     "nama": "Simpang Bandara",
+     "lokasi": "Simpang Bandara, Kota Pekanbaru, Riau",
+     "stream": "",
+     "lat": 0.502001,
+     "lon": 101.435406,
+     "tipe": "hls",
+     "kategori": "bandara",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=pekanbaru-simpang-bandara"
+    },
+    {
+     "nama": "Simpang Baterai A",
+     "lokasi": "Simpang Baterai A, Kota Pekanbaru, Riau",
+     "stream": "",
+     "lat": 0.510766,
+     "lon": 101.432015,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=pekanbaru-simpang-baterai-a"
+    },
+    {
+     "nama": "Simpang Baterai A 2",
+     "lokasi": "Simpang Baterai A 2, Kota Pekanbaru, Riau",
+     "stream": "",
+     "lat": 0.510766,
+     "lon": 101.432015,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=pekanbaru-simpang-baterai-a-2"
+    },
+    {
+     "nama": "Simpang Pasir Putih",
+     "lokasi": "Simpang Pasir Putih, Kota Pekanbaru, Riau",
+     "stream": "",
+     "lat": 0.516341,
+     "lon": 101.436512,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=pekanbaru-simpang-pasir-putih"
+    },
+    {
+     "nama": "Simpang Tabek Gadang",
+     "lokasi": "Simpang Tabek Gadang, Kota Pekanbaru, Riau",
+     "stream": "",
+     "lat": 0.5049,
+     "lon": 101.435161,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=pekanbaru-simpang-tabek-gadang"
+    },
+    {
+     "nama": "Simpang Tabek Gadang 2",
+     "lokasi": "Simpang Tabek Gadang 2, Kota Pekanbaru, Riau",
+     "stream": "",
+     "lat": 0.5049,
+     "lon": 101.435161,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=pekanbaru-simpang-tabek-gadang-2"
+    },
+    {
+     "nama": "Soekarno Hatta - Arifin Ahmad 1",
+     "lokasi": "Soekarno Hatta - Arifin Ahmad 1, Kota Pekanbaru, Riau",
+     "stream": "",
+     "lat": 0.513605,
+     "lon": 101.447871,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=pekanbaru-soekarno-hatta-arifin-ahmad-1"
+    },
+    {
+     "nama": "Soekarno Hatta - Arifin Ahmad 3",
+     "lokasi": "Soekarno Hatta - Arifin Ahmad 3, Kota Pekanbaru, Riau",
+     "stream": "",
+     "lat": 0.513605,
+     "lon": 101.447871,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=pekanbaru-soekarno-hatta-arifin-ahmad-3"
+    },
+    {
+     "nama": "Stadion Rumbai",
+     "lokasi": "Stadion Rumbai, Kota Pekanbaru, Riau",
+     "stream": "",
+     "lat": 0.508071,
+     "lon": 101.437708,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=pekanbaru-stadion-rumbai"
+    },
+    {
+     "nama": "Sudirman - Gajah Mada",
+     "lokasi": "Sudirman - Gajah Mada, Kota Pekanbaru, Riau",
+     "stream": "",
+     "lat": 0.510157,
+     "lon": 101.434205,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=pekanbaru-sudirman-gajah-mada"
+    },
+    {
+     "nama": "Sudirman - Harapan Raya",
+     "lokasi": "Sudirman - Harapan Raya, Kota Pekanbaru, Riau",
+     "stream": "",
+     "lat": 0.502034,
+     "lon": 101.44167,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=pekanbaru-sudirman-harapan-raya"
+    },
+    {
+     "nama": "Sudirman - Harapan Raya (Announcer)",
+     "lokasi": "Sudirman - Harapan Raya (Announcer), Kota Pekanbaru, Riau",
+     "stream": "",
+     "lat": 0.502034,
+     "lon": 101.44167,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=pekanbaru-sudirman-harapan-raya-announcer"
+    },
+    {
+     "nama": "Sudirman - Tengku Bey",
+     "lokasi": "Sudirman - Tengku Bey, Kota Pekanbaru, Riau",
+     "stream": "",
+     "lat": 0.511623,
+     "lon": 101.447542,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=pekanbaru-sudirman-tengku-bey"
+    },
+    {
      "nama": "Tol PERMAI KM 37+250 A",
      "lokasi": "Jalan Tol Pekanbaru - Dumai (PERMAI KM 37+250 A), Riau, Riau",
      "stream": "",
@@ -5244,6 +5230,17 @@
      "kategori": "tol",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=hk-permai-9qn4J4BQYYjO1670835562244"
+    },
+    {
+     "nama": "Tuanku Tambusai - Paus",
+     "lokasi": "Tuanku Tambusai - Paus, Kota Pekanbaru, Riau",
+     "stream": "",
+     "lat": 0.515144,
+     "lon": 101.442754,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=pekanbaru-tuanku-tambusai-paus"
     }
    ]
   },
@@ -5981,7 +5978,7 @@
    ]
   },
   {
-   "nama": "Kota Bukittinggi",
+   "nama": "Kota Padang",
    "pulau": "Sumatera",
    "provinsi": "Sumatera Barat",
    "sumber": "CCTV Nusantara",
@@ -6271,17 +6268,6 @@
      "kategori": "pengadilan",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=badilag-liveapp-462957784546868314022397"
-    },
-    {
-     "nama": "PA. MANINJAU - PTSP",
-     "lokasi": "PA. MANINJAU (Kabupaten Agam)",
-     "stream": "",
-     "lat": -0.29204,
-     "lon": 100.192647,
-     "tipe": "hls",
-     "kategori": "pengadilan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=badilag-liveapp-700451274852678252514228"
     },
     {
      "nama": "PA. MANINJAU - RUANG TUNGGU SIDANG",
@@ -6667,17 +6653,6 @@
      "kategori": "jalan",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=bukittinggi-simpang-bni-d2"
-    },
-    {
-     "nama": "Simpang Depan DPRD [D11]",
-     "lokasi": "Simpang Depan DPRD, Kota Bukittinggi, Sumatera Barat",
-     "stream": "",
-     "lat": -0.303742,
-     "lon": 100.36208,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=bukittinggi-simpang-depan-dprd-d11"
     },
     {
      "nama": "Simpang Gaduik [D13]",
@@ -7293,17 +7268,6 @@
      "tautan": "https://cctvnusantara.com/embed?cam=badilag-liveapp-859785110057474604788079"
     },
     {
-     "nama": "RSUD Serambi Madinah",
-     "lokasi": "RSUD Serambi Madinah (Kota Solok)",
-     "stream": "",
-     "lat": -0.7944,
-     "lon": 100.6573,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": "CCTV Area Publik Kota Solok",
-     "tautan": "https://cctvnusantara.com/embed?cam=solok-kota-rsud-serambi-madinah"
-    },
-    {
      "nama": "Simpang Ambacang - Kamera 2",
      "lokasi": "Simpang Ambacang - Kamera 2 (Kota Solok)",
      "stream": "",
@@ -7578,6 +7542,39 @@
      "kategori": "tol",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=binamarga-tol-padang-sicincin-6"
+    },
+    {
+     "nama": "Tol Padang - Sicincin - PACIN KM 04+600 A",
+     "lokasi": "Tol Padang - Sicincin, PACIN KM 04+600 A",
+     "stream": "",
+     "lat": -0.740132,
+     "lon": 100.314953,
+     "tipe": "hls",
+     "kategori": "tol",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=binamarga-tol-padang-sicincin-7"
+    },
+    {
+     "nama": "Tol Padang - Sicincin - PACIN KM 04+600 B",
+     "lokasi": "Tol Padang - Sicincin, PACIN KM 04+600 B",
+     "stream": "",
+     "lat": -0.762635,
+     "lon": 100.30512,
+     "tipe": "hls",
+     "kategori": "tol",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=binamarga-tol-padang-sicincin-8"
+    },
+    {
+     "nama": "Tol Padang - Sicincin - PACIN KM 06+400 A",
+     "lokasi": "Tol Padang - Sicincin, PACIN KM 06+400 A",
+     "stream": "",
+     "lat": -0.74816,
+     "lon": 100.299115,
+     "tipe": "hls",
+     "kategori": "tol",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=binamarga-tol-padang-sicincin-11"
     },
     {
      "nama": "Tol Padang - Sicincin - PACIN KM 06+400 B",
@@ -8834,17 +8831,6 @@
      "tautan": "https://cctvnusantara.com/embed?cam=palembang-cctv-kambangiwak-28"
     },
     {
-     "nama": "CCTV Lampu Merah Kol Atmo",
-     "lokasi": "CCTV Lampu Merah Kol Atmo (Kota Palembang)",
-     "stream": "",
-     "lat": -2.981811,
-     "lon": 104.758485,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": "palembang-cctv",
-     "tautan": "https://cctvnusantara.com/embed?cam=palembang-cctv-mandiri-38"
-    },
-    {
      "nama": "CCTV Masjid Agung",
      "lokasi": "CCTV Masjid Agung",
      "stream": "",
@@ -8898,17 +8884,6 @@
      "kategori": "jalan",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=palembang-cctv-punti-kayu-14"
-    },
-    {
-     "nama": "CCTV SP Charitas",
-     "lokasi": "CCTV SP Charitas",
-     "stream": "",
-     "lat": -2.976768,
-     "lon": 104.75434,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=palembang-cctv-charitas-08"
     },
     {
      "nama": "CCTV SP Samsat",
@@ -10088,17 +10063,6 @@
      "tautan": "https://cctvnusantara.com/embed?cam=hk-palindra-109071886715896498805239"
     },
     {
-     "nama": "Tol PALINDRA KM 13+800 A",
-     "lokasi": "Tol PALINDRA KM 13+800 A, Ogan Ilir / Palembang, Sumatera Selatan, Sumatera Selatan",
-     "stream": "",
-     "lat": -3.1555346414285577,
-     "lon": 104.73244480182213,
-     "tipe": "hls",
-     "kategori": "tol",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=hk-palindra-732417270801764994091215"
-    },
-    {
      "nama": "Tol PALINDRA KM 13+800 B",
      "lokasi": "Tol PALINDRA KM 13+800 B, Ogan Ilir / Palembang, Sumatera Selatan, Sumatera Selatan",
      "stream": "",
@@ -10110,50 +10074,6 @@
      "tautan": "https://cctvnusantara.com/embed?cam=hk-palindra-368855706909873295217771"
     },
     {
-     "nama": "Tol PALINDRA KM 15+600 A",
-     "lokasi": "Tol PALINDRA KM 15+600 A, Ogan Ilir / Palembang, Sumatera Selatan, Sumatera Selatan",
-     "stream": "",
-     "lat": -3.1645459833491283,
-     "lon": 104.70049505145084,
-     "tipe": "hls",
-     "kategori": "tol",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=hk-palindra-193092754451782032570212"
-    },
-    {
-     "nama": "Tol PALINDRA KM 15+600 B",
-     "lokasi": "Tol PALINDRA KM 15+600 B, Ogan Ilir / Palembang, Sumatera Selatan, Sumatera Selatan",
-     "stream": "",
-     "lat": -3.1453316976392593,
-     "lon": 104.70623166748908,
-     "tipe": "hls",
-     "kategori": "tol",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=hk-palindra-127104226901962367745581"
-    },
-    {
-     "nama": "Tol PALINDRA KM 17+600 A",
-     "lokasi": "Tol PALINDRA KM 17+600 A, Ogan Ilir / Palembang, Sumatera Selatan, Sumatera Selatan",
-     "stream": "",
-     "lat": -3.1605698152411836,
-     "lon": 104.72922673142465,
-     "tipe": "hls",
-     "kategori": "tol",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=hk-palindra-471284255651623150354995"
-    },
-    {
-     "nama": "Tol PALINDRA KM 17+600 B",
-     "lokasi": "Tol PALINDRA KM 17+600 B, Ogan Ilir / Palembang, Sumatera Selatan, Sumatera Selatan",
-     "stream": "",
-     "lat": -3.1514114794645796,
-     "lon": 104.73326553081424,
-     "tipe": "hls",
-     "kategori": "tol",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=hk-palindra-095075257774403453902913"
-    },
-    {
      "nama": "Tol Palindra - PALINDRA GT Indralaya",
      "lokasi": "Tol Palindra, PALINDRA GT Indralaya",
      "stream": "",
@@ -10163,6 +10083,17 @@
      "kategori": "tol",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=binamarga-tol-palembang-indralaya-3"
+    },
+    {
+     "nama": "Tol Palindra - PALINDRA GT KTM RAMBUTAN",
+     "lokasi": "Tol Palindra, PALINDRA GT KTM RAMBUTAN",
+     "stream": "",
+     "lat": -3.183329,
+     "lon": 104.668871,
+     "tipe": "hls",
+     "kategori": "tol",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=binamarga-tol-palembang-indralaya-4"
     },
     {
      "nama": "Tol Palindra - PALINDRA Gate Palembang",
@@ -10229,17 +10160,6 @@
      "kategori": "tol",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=binamarga-tol-palembang-indralaya-8"
-    },
-    {
-     "nama": "Tol Palindra - PALINDRA KM 05+600 A",
-     "lokasi": "Tol Palindra, PALINDRA KM 05+600 A",
-     "stream": "",
-     "lat": -3.166983,
-     "lon": 104.675986,
-     "tipe": "hls",
-     "kategori": "tol",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=binamarga-tol-palembang-indralaya-9"
     },
     {
      "nama": "Tol Palindra - PALINDRA KM 05+600 B",
@@ -11763,6 +11683,17 @@
      "kategori": "jalan",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=medan-atcs-71-0"
+    },
+    {
+     "nama": "SIMPANG THAMRIN YAMIN",
+     "lokasi": "SIMPANG THAMRIN YAMIN",
+     "stream": "",
+     "lat": 3.596883,
+     "lon": 98.687526,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=medan-atcs-53-0"
     },
     {
      "nama": "SIMPANG TVRI",
@@ -15553,17 +15484,6 @@
      "tautan": "https://cctvnusantara.com/embed?cam=tol-astra-mms-km-97-b"
     },
     {
-     "nama": "Tol Tangerang-Merak - KM45A Rest Area 45",
-     "lokasi": "Tol Tangerang-Merak KM45A Rest Area 45 (Astra Tol MMS)",
-     "stream": "",
-     "lat": -6.188,
-     "lon": 106.355,
-     "tipe": "hls",
-     "kategori": "tol",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=tol-astra-mms-km45a-rest-area-45"
-    },
-    {
      "nama": "Tol Tangerang-Merak - Rest Area KM 68 B",
      "lokasi": "Tol Tangerang-Merak Rest Area KM 68 B (Astra Tol MMS)",
      "stream": "",
@@ -16080,6 +16000,17 @@
      "tautan": "https://cctvnusantara.com/embed?cam=jogja-1139"
     },
     {
+     "nama": "CCTV Jogja - BandaraSelatan",
+     "lokasi": "DI Yogyakarta - BandaraSelatan (Dinas Perhubungan DIY)",
+     "stream": "",
+     "lat": -7.78374206,
+     "lon": 110.4379092,
+     "tipe": "hls",
+     "kategori": "bandara",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=jogja-1118"
+    },
+    {
      "nama": "CCTV Jogja - BandaraTimur",
      "lokasi": "DI Yogyakarta - BandaraTimur (Dinas Perhubungan DIY)",
      "stream": "",
@@ -16133,6 +16064,17 @@
      "kategori": "jalan",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=jogja-1946"
+    },
+    {
+     "nama": "CCTV Jogja - Besi",
+     "lokasi": "DI Yogyakarta - Besi (Dinas Perhubungan DIY)",
+     "stream": "",
+     "lat": -7.70051587,
+     "lon": 110.4152766,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=jogja-1117"
     },
     {
      "nama": "CCTV Jogja - BlokO",
@@ -16320,6 +16262,17 @@
      "kategori": "jalan",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=jogja-2138"
+    },
+    {
+     "nama": "CCTV Jogja - DemenGlagah",
+     "lokasi": "DI Yogyakarta - DemenGlagah (Dinas Perhubungan DIY)",
+     "stream": "",
+     "lat": -7.8880664,
+     "lon": 110.09248793,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=jogja-1816"
     },
     {
      "nama": "CCTV Jogja - DemenGlagah TC",
@@ -16806,15 +16759,15 @@
      "tautan": "https://cctvnusantara.com/embed?cam=jogja-816-1"
     },
     {
-     "nama": "CCTV Jogja - Gramedia2",
-     "lokasi": "DI Yogyakarta - Gramedia2 (Dinas Kominfosan Yogyakarta)",
+     "nama": "CCTV Jogja - Gramedia1",
+     "lokasi": "DI Yogyakarta - Gramedia1 (Dinas Perhubungan DIY)",
      "stream": "",
-     "lat": -7.78307767,
-     "lon": 110.37483105,
+     "lat": -7.7830265,
+     "lon": 110.37472093,
      "tipe": "hls",
      "kategori": "jalan",
      "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=jogja-850-1"
+     "tautan": "https://cctvnusantara.com/embed?cam=jogja-1163"
     },
     {
      "nama": "CCTV Jogja - GramediaTimur",
@@ -16883,6 +16836,17 @@
      "tautan": "https://cctvnusantara.com/embed?cam=jogja-2139"
     },
     {
+     "nama": "CCTV Jogja - Janti",
+     "lokasi": "DI Yogyakarta - Janti (Dinas Perhubungan DIY)",
+     "stream": "",
+     "lat": -7.78340429,
+     "lon": 110.41032127,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=jogja-1115"
+    },
+    {
      "nama": "CCTV Jogja - JatiKencanaBarat",
      "lokasi": "DI Yogyakarta - JatiKencanaBarat (Dinas Perhubungan DIY)",
      "stream": "",
@@ -16892,6 +16856,17 @@
      "kategori": "jalan",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=jogja-1120"
+    },
+    {
+     "nama": "CCTV Jogja - Jejeran",
+     "lokasi": "DI Yogyakarta - Jejeran (Dinas Perhubungan DIY)",
+     "stream": "",
+     "lat": -7.87006861,
+     "lon": 110.39108563,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=jogja-1142"
     },
     {
      "nama": "CCTV Jogja - JembatanKrasakJogja",
@@ -16947,6 +16922,17 @@
      "kategori": "jalan",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=jogja-1917"
+    },
+    {
+     "nama": "CCTV Jogja - JoktengKulon",
+     "lokasi": "DI Yogyakarta - JoktengKulon (Dinas Kominfosan Yogyakarta)",
+     "stream": "",
+     "lat": -7.81307132,
+     "lon": 110.35595942,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=jogja-820"
     },
     {
      "nama": "CCTV Jogja - JoktengWetan",
@@ -17433,17 +17419,6 @@
      "tautan": "https://cctvnusantara.com/embed?cam=jogja-2079"
     },
     {
-     "nama": "CCTV Jogja - KarangnongkoTengah",
-     "lokasi": "DI Yogyakarta - KarangnongkoTengah (Dinas Kominfo Kulon Progo)",
-     "stream": "",
-     "lat": -7.86559733,
-     "lon": 110.15620733,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=jogja-2081"
-    },
-    {
      "nama": "CCTV Jogja - Kasihan",
      "lokasi": "DI Yogyakarta - Kasihan (Dinas Perhubungan DIY)",
      "stream": "",
@@ -17631,6 +17606,28 @@
      "tautan": "https://cctvnusantara.com/embed?cam=jogja-1124"
     },
     {
+     "nama": "CCTV Jogja - MaguwoBarat",
+     "lokasi": "DI Yogyakarta - MaguwoBarat (Dinas Perhubungan DIY)",
+     "stream": "",
+     "lat": -7.78345041,
+     "lon": 110.42944779,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=jogja-1099"
+    },
+    {
+     "nama": "CCTV Jogja - MaguwoTimur",
+     "lokasi": "DI Yogyakarta - MaguwoTimur (Dinas Perhubungan DIY)",
+     "stream": "",
+     "lat": -7.78345572,
+     "lon": 110.43006068,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=jogja-1131"
+    },
+    {
      "nama": "CCTV Jogja - MandalaSeyeganBarat",
      "lokasi": "DI Yogyakarta - MandalaSeyeganBarat (Dinas Kominfo Sleman)",
      "stream": "",
@@ -17796,6 +17793,17 @@
      "tautan": "https://cctvnusantara.com/embed?cam=jogja-1818"
     },
     {
+     "nama": "CCTV Jogja - Ngeplang",
+     "lokasi": "DI Yogyakarta - Ngeplang (Dinas Perhubungan DIY)",
+     "stream": "",
+     "lat": -7.82674201,
+     "lon": 110.22443165,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=jogja-1817"
+    },
+    {
      "nama": "CCTV Jogja - NgingrongMulo",
      "lokasi": "DI Yogyakarta - NgingrongMulo (Dinas Kominfo Gunungkidul)",
      "stream": "",
@@ -17827,6 +17835,17 @@
      "kategori": "jalan",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=jogja-826"
+    },
+    {
+     "nama": "CCTV Jogja - Pakem",
+     "lokasi": "DI Yogyakarta - Pakem (Dinas Perhubungan DIY)",
+     "stream": "",
+     "lat": -7.66730958,
+     "lon": 110.41806788,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=jogja-2334"
     },
     {
      "nama": "CCTV Jogja - PancuranFIX",
@@ -18621,17 +18640,6 @@
      "tautan": "https://cctvnusantara.com/embed?cam=jogja-2203"
     },
     {
-     "nama": "CCTV Jogja - PuskesmasMoyudanSelatan",
-     "lokasi": "DI Yogyakarta - PuskesmasMoyudanSelatan (Dinas Kominfo Sleman)",
-     "stream": "",
-     "lat": -7.77605126,
-     "lon": 110.25260597,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=jogja-2317"
-    },
-    {
      "nama": "CCTV Jogja - PuskesmasMoyudanUtara",
      "lokasi": "DI Yogyakarta - PuskesmasMoyudanUtara (Dinas Kominfo Sleman)",
      "stream": "",
@@ -18786,6 +18794,17 @@
      "tautan": "https://cctvnusantara.com/embed?cam=jogja-2134"
     },
     {
+     "nama": "CCTV Jogja - S3GadingSelatan",
+     "lokasi": "DI Yogyakarta - S3GadingSelatan (Dinas Kominfo Gunungkidul)",
+     "stream": "",
+     "lat": -7.91806693,
+     "lon": 110.55727362,
+     "tipe": "hls",
+     "kategori": "wisata",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=jogja-2030"
+    },
+    {
      "nama": "CCTV Jogja - S3NgawenTimur",
      "lokasi": "DI Yogyakarta - S3NgawenTimur (Dinas Kominfo Gunungkidul)",
      "stream": "",
@@ -18905,6 +18924,17 @@
      "kategori": "wisata",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=jogja-1995"
+    },
+    {
+     "nama": "CCTV Jogja - S4GadingUtara",
+     "lokasi": "DI Yogyakarta - S4GadingUtara (Dinas Kominfo Gunungkidul)",
+     "stream": "",
+     "lat": -7.914201,
+     "lon": 110.55582,
+     "tipe": "hls",
+     "kategori": "wisata",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=jogja-1992"
     },
     {
      "nama": "CCTV Jogja - S4KarangmojoBarat",
@@ -20183,17 +20213,6 @@
      "tautan": "https://cctvnusantara.com/embed?cam=jogja-2297"
     },
     {
-     "nama": "CCTV Jogja - Terminal",
-     "lokasi": "DI Yogyakarta - Terminal (Dinas Kominfo Kulon Progo)",
-     "stream": "",
-     "lat": -7.86468751,
-     "lon": 110.15170117,
-     "tipe": "hls",
-     "kategori": "publik",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=jogja-1038"
-    },
-    {
      "nama": "CCTV Jogja - TetegKulon",
      "lokasi": "DI Yogyakarta - TetegKulon (Dinas Kominfo Kulon Progo)",
      "stream": "",
@@ -20247,6 +20266,28 @@
      "kategori": "wisata",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=jogja-2057"
+    },
+    {
+     "nama": "CCTV Jogja - Toyan",
+     "lokasi": "DI Yogyakarta - Toyan (Dinas Perhubungan DIY)",
+     "stream": "",
+     "lat": -7.89220293,
+     "lon": 110.12933761,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=jogja-1102"
+    },
+    {
+     "nama": "CCTV Jogja - Tugu2",
+     "lokasi": "DI Yogyakarta - Tugu2 (Dinas Perhubungan DIY)",
+     "stream": "",
+     "lat": -7.78271417,
+     "lon": 110.36721663,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=jogja-1157"
     },
     {
      "nama": "CCTV Jogja - Tugu3",
@@ -20852,6 +20893,17 @@
      "kategori": "jalan",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=jogja-848"
+    },
+    {
+     "nama": "CCTV Jogja - Watulunyu",
+     "lokasi": "DI Yogyakarta - Watulunyu (Dinas Kominfo Kulon Progo)",
+     "stream": "",
+     "lat": -7.85556908,
+     "lon": 110.16463739,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=jogja-2082"
     },
     {
      "nama": "CCTV Jogja - Wirobrajan",
@@ -26806,17 +26858,6 @@
      "tautan": "https://cctvnusantara.com/embed?cam=binamarga-tol-cibitung-cilincing-11"
     },
     {
-     "nama": "Tol Cibitung - Cilincing - MR STA 20",
-     "lokasi": "Tol Cibitung - Cilincing, MR STA 20",
-     "stream": "",
-     "lat": -6.1834,
-     "lon": 107.0402,
-     "tipe": "hls",
-     "kategori": "tol",
-     "sumber": "Bina Marga PU",
-     "tautan": "https://cctvnusantara.com/embed?cam=binamarga-tol-cibitung-cilincing-9"
-    },
-    {
      "nama": "Tol Cibitung - Cilincing - MR STA 21",
      "lokasi": "Tol Cibitung - Cilincing, MR STA 21",
      "stream": "",
@@ -29870,26 +29911,15 @@
      "tautan": "https://cctvnusantara.com/embed?cam=kbb-dishub-cililinSdkrt"
     },
     {
-     "nama": "ATCS KBB - CIBURUY - CIPATAT",
-     "lokasi": "CIBURUY - CIPATAT, Kabupaten Bandung Barat, Jawa Barat",
+     "nama": "ATCS KBB - CIHAMPELAS - BBS",
+     "lokasi": "CIHAMPELAS - BBS, Kabupaten Bandung Barat, Jawa Barat",
      "stream": "",
-     "lat": -6.833915591335607,
-     "lon": 107.46786140543834,
+     "lat": -6.925062,
+     "lon": 107.47979,
      "tipe": "hls",
      "kategori": "jalan",
      "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=kbb-dishub-ciburuy_cipatat"
-    },
-    {
-     "nama": "ATCS KBB - CIBURUY - TAGOG",
-     "lokasi": "CIBURUY - TAGOG, Kabupaten Bandung Barat, Jawa Barat",
-     "stream": "",
-     "lat": -6.835305754629991,
-     "lon": 107.47008764229965,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=kbb-dishub-ciburuy_tagog"
+     "tautan": "https://cctvnusantara.com/embed?cam=kbb-dishub-Cihampelas(BBS)"
     },
     {
      "nama": "ATCS KBB - FARMHOUSE - BANDUNG",
@@ -30035,6 +30065,17 @@
      "tautan": "https://cctvnusantara.com/embed?cam=kbb-dishub-padalarangCihaliwungcikalong"
     },
     {
+     "nama": "ATCS KBB - PADALARANG - CIHALIWUNG - STASIUN",
+     "lokasi": "PADALARANG - CIHALIWUNG - STASIUN, Kabupaten Bandung Barat, Jawa Barat",
+     "stream": "",
+     "lat": -6.836834916625617,
+     "lon": 107.48848128886098,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=kbb-dishub-padalarangCihaliwungSTATIUN"
+    },
+    {
      "nama": "ATCS KBB - PADALARANG - GEDONG 5 ATAS - KERTAJAYA",
      "lokasi": "PADALARANG - GEDONG 5 ATAS - KERTAJAYA, Kabupaten Bandung Barat, Jawa Barat",
      "stream": "",
@@ -30057,15 +30098,15 @@
      "tautan": "https://cctvnusantara.com/embed?cam=kbb-dishub-gedong5atas"
     },
     {
-     "nama": "ATCS KBB - PADALARANG - GEDONG 5 BAWAH - STASION",
-     "lokasi": "PADALARANG - GEDONG 5 BAWAH - STASION, Kabupaten Bandung Barat, Jawa Barat",
+     "nama": "ATCS KBB - PADALARANG - GEDONG 5 BAWAH - TOL",
+     "lokasi": "PADALARANG - GEDONG 5 BAWAH - TOL, Kabupaten Bandung Barat, Jawa Barat",
      "stream": "",
-     "lat": -6.84724847811174,
-     "lon": 107.49203582004206,
+     "lat": -6.848028759489725,
+     "lon": 107.49220211721891,
      "tipe": "hls",
-     "kategori": "jalan",
+     "kategori": "tol",
      "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=kbb-dishub-padalarangGedonglime"
+     "tautan": "https://cctvnusantara.com/embed?cam=kbb-dishub-gedong5bawahtol"
     },
     {
      "nama": "ATCS KBB - PADALARANG - GIANT - TAGOG",
@@ -30090,6 +30131,17 @@
      "tautan": "https://cctvnusantara.com/embed?cam=kbb-dishub-kbptol"
     },
     {
+     "nama": "ATCS KBB - PADALARANG - PURABAYA - CIPATAT",
+     "lokasi": "PADALARANG - PURABAYA - CIPATAT, Kabupaten Bandung Barat, Jawa Barat",
+     "stream": "",
+     "lat": -6.841275583629645,
+     "lon": 107.48152527462065,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=kbb-dishub-purabayaCipatat"
+    },
+    {
      "nama": "ATCS KBB - PADALARANG - PURABAYA - KAVALERI",
      "lokasi": "PADALARANG - PURABAYA - KAVALERI, Kabupaten Bandung Barat, Jawa Barat",
      "stream": "",
@@ -30101,15 +30153,37 @@
      "tautan": "https://cctvnusantara.com/embed?cam=kbb-dishub-purabayaKavaleri"
     },
     {
-     "nama": "ATCS KBB - PADALARANG - PURABAYA - TAGOG",
-     "lokasi": "PADALARANG - PURABAYA - TAGOG, Kabupaten Bandung Barat, Jawa Barat",
+     "nama": "ATCS KBB - PADALARANG GIANT - TOL",
+     "lokasi": "PADALARANG GIANT - TOL, Kabupaten Bandung Barat, Jawa Barat",
      "stream": "",
-     "lat": -6.840862717447153,
-     "lon": 107.48069353010696,
+     "lat": -6.850531,
+     "lon": 107.495829,
+     "tipe": "hls",
+     "kategori": "tol",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=kbb-dishub-giantTol"
+    },
+    {
+     "nama": "ATCS KBB - SIMPANG BBS - CILILIN",
+     "lokasi": "SIMPANG BBS - CILILIN, Kabupaten Bandung Barat, Jawa Barat",
+     "stream": "",
+     "lat": -6.935720814519057,
+     "lon": 107.50354778846983,
      "tipe": "hls",
      "kategori": "jalan",
      "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=kbb-dishub-purabayaTagog"
+     "tautan": "https://cctvnusantara.com/embed?cam=kbb-dishub-simpangBBS(cililin)"
+    },
+    {
+     "nama": "ATCS KBB - SIMPANG BBS - CIPATIK",
+     "lokasi": "SIMPANG BBS - CIPATIK, Kabupaten Bandung Barat, Jawa Barat",
+     "stream": "",
+     "lat": -6.935237203257295,
+     "lon": 107.50502550688547,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=kbb-dishub-simpangBBS(cipatik)"
     },
     {
      "nama": "ATCS KBB - TAGOG PADALARANG - BANDUNG",
@@ -30464,17 +30538,6 @@
      "kategori": "jalan",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=ciamis-atcs-5"
-    },
-    {
-     "nama": "Simpang Cirahong Arah Pahlawan",
-     "lokasi": "Simpang Cirahong Arah Pahlawan",
-     "stream": "",
-     "lat": -7.3344272,
-     "lon": 108.3213353,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=ciamis-atcs-2"
     },
     {
      "nama": "Simpang Graha Arah Kodim",
@@ -30862,6 +30925,39 @@
      "kategori": "jalan",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=indramayu-cctv-18"
+    },
+    {
+     "nama": "PA. INDRAMAYU - KANTIN/MUSHOLA/HALAMAN PARKIR",
+     "lokasi": "PA. INDRAMAYU (KANTIN/MUSHOLA/HALAMAN PARKIR)",
+     "stream": "https://paindramayu.cctvbadilag.my.id/400766PAINDRAMAYU/play.html?name=042611400687757223254733",
+     "lat": -6.3283,
+     "lon": 108.321434,
+     "tipe": "iframe",
+     "kategori": "pengadilan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=badilag-liveapp-042611400687757223254733"
+    },
+    {
+     "nama": "PA. INDRAMAYU - PTSP",
+     "lokasi": "PA. INDRAMAYU (PTSP)",
+     "stream": "https://paindramayu.cctvbadilag.my.id/400766PAINDRAMAYU/play.html?name=249316081644758877751828",
+     "lat": -6.3275,
+     "lon": 108.317824,
+     "tipe": "iframe",
+     "kategori": "pengadilan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=badilag-liveapp-249316081644758877751828"
+    },
+    {
+     "nama": "PA. INDRAMAYU - RUANG TUNGGU SIDANG",
+     "lokasi": "PA. INDRAMAYU (RUANG TUNGGU SIDANG)",
+     "stream": "https://paindramayu.cctvbadilag.my.id/400766PAINDRAMAYU/play.html?name=237471021762630569400105",
+     "lat": -6.328453,
+     "lon": 108.321606,
+     "tipe": "iframe",
+     "kategori": "pengadilan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=badilag-liveapp-237471021762630569400105"
     },
     {
      "nama": "SUKAURIP - RAWADALEM",
@@ -31432,50 +31528,6 @@
    "sumber": "CCTV Nusantara",
    "kamera": [
     {
-     "nama": "CIAWI — SIMPANG CIAWI 1",
-     "lokasi": "Simpang Ciawi, Kabupaten Bogor, Jawa Barat",
-     "stream": "",
-     "lat": -6.6575,
-     "lon": 106.8528,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=kabbogor-ciawi1"
-    },
-    {
-     "nama": "GADOG — SIMPANG GADOG",
-     "lokasi": "Simpang Gadog, Kabupaten Bogor, Jawa Barat",
-     "stream": "",
-     "lat": -6.6644,
-     "lon": 106.877,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=kabbogor-gadog"
-    },
-    {
-     "nama": "GADOG — SIMPANG GADOG 1",
-     "lokasi": "Simpang Gadog, Kabupaten Bogor, Jawa Barat",
-     "stream": "",
-     "lat": -6.6644,
-     "lon": 106.877,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=kabbogor-gadog1"
-    },
-    {
-     "nama": "GADOG — SIMPANG GADOG 2",
-     "lokasi": "Simpang Gadog, Kabupaten Bogor, Jawa Barat",
-     "stream": "",
-     "lat": -6.6644,
-     "lon": 106.877,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=kabbogor-gadog2"
-    },
-    {
      "nama": "Kawasan Puncak - Simpang Ciloto & Botol Kecap",
      "lokasi": "Simpang Ciloto / Jalur Puncak KM 92, Cipanas, Cianjur",
      "stream": "",
@@ -31548,6 +31600,17 @@
      "kategori": "jalan",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=pelindung-48a4d270-9db2-4111-b94e-d026129b2802"
+    },
+    {
+     "nama": "BATAS KOTA 02",
+     "lokasi": "BATAS KOTA 02, Kota Bandung, Jawa Barat",
+     "stream": "",
+     "lat": -6.910573,
+     "lon": 107.568274,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=pelindung-ea091d44-fe6d-4731-bda7-4e78398bb3d5"
     },
     {
      "nama": "BCH Laswi 1",
@@ -36134,6 +36197,17 @@
      "tautan": "https://cctvnusantara.com/embed?cam=pelindung-a1707955-b042-42b1-8262-7a1584a02823"
     },
     {
+     "nama": "PASTEUR-PASOPATI 01",
+     "lokasi": "PASTEUR-PASOPATI_01, Kota Bandung, Jawa Barat",
+     "stream": "",
+     "lat": -6.900444,
+     "lon": 107.597944,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=pelindung-58b41f2d-7f7c-47f9-800d-3eabd236612a"
+    },
+    {
      "nama": "PASTEUR-PASOPATI 02",
      "lokasi": "PASTEUR-PASOPATI_02, Kota Bandung, Jawa Barat",
      "stream": "",
@@ -36376,15 +36450,15 @@
      "tautan": "https://cctvnusantara.com/embed?cam=pelindung-569d537f-85ce-423d-ba50-7e89dbe2cef9"
     },
     {
-     "nama": "RIAU BANDA 1",
-     "lokasi": "RIAU BANDA 1, Kota Bandung, Jawa Barat",
+     "nama": "RIAU BANDA 2",
+     "lokasi": "RIAU BANDA 2, Kota Bandung, Jawa Barat",
      "stream": "",
-     "lat": -6.906176262759779,
-     "lon": 107.61675354627164,
+     "lat": -6.906387439899253,
+     "lon": 107.61672198772432,
      "tipe": "hls",
      "kategori": "jalan",
      "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=pelindung-bccfc9c4-c4c2-4fde-94be-0b656e2c6577"
+     "tautan": "https://cctvnusantara.com/embed?cam=pelindung-aa8587f0-ed04-4482-ba9e-a7528d11c546"
     },
     {
      "nama": "RIAU BANDA 3",
@@ -36964,6 +37038,17 @@
      "kategori": "jalan",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=pelindung-8390f861-47ed-48b2-8f7f-415c9bc5c3a8"
+    },
+    {
+     "nama": "SUKAHAJI 02",
+     "lokasi": "SUKAHAJI 02, Kota Bandung, Jawa Barat",
+     "stream": "",
+     "lat": -6.926732,
+     "lon": 107.585509,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=pelindung-cc079dfa-4e7d-4ea2-aeb1-210354472384"
     },
     {
      "nama": "SUKAHAJI 03",
@@ -37552,6 +37637,17 @@
      "tautan": "https://cctvnusantara.com/embed?cam=pelindung-945d6873-64dc-4990-a3c5-c5bb67e02000"
     },
     {
+     "nama": "TM ALUN-ALUN BANDUNG 01",
+     "lokasi": "TM ALUN-ALUN BANDUNG 01, Kota Bandung",
+     "stream": "",
+     "lat": -6.9218261554165155,
+     "lon": 107.60706636669488,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=pelindung-6dc07627-cba0-4d47-a516-8f53f2a11fbc"
+    },
+    {
      "nama": "TM ALUN-ALUN BANDUNG 02",
      "lokasi": "Kota Bandung",
      "stream": "https://pelindung.bandung.go.id:3443/video/DPKP3/tmalun2bdg2.m3u8",
@@ -37818,6 +37914,83 @@
    "sumber": "CCTV Nusantara",
    "kamera": [
     {
+     "nama": "ALUN ALUN ARAH CIMARAGAS",
+     "lokasi": "ALUN ALUN ARAH CIMARAGAS",
+     "stream": "",
+     "lat": -7.369889,
+     "lon": 108.541934,
+     "tipe": "hls",
+     "kategori": "publik",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=banjar-atcs-18"
+    },
+    {
+     "nama": "ALUN ALUN DARI PARUNGSARI",
+     "lokasi": "ALUN ALUN DARI PARUNGSARI",
+     "stream": "",
+     "lat": -7.369889,
+     "lon": 108.541934,
+     "tipe": "hls",
+     "kategori": "publik",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=banjar-atcs-28"
+    },
+    {
+     "nama": "DOBO BBWS",
+     "lokasi": "DOBO BBWS",
+     "stream": "",
+     "lat": -7.384,
+     "lon": 108.5342,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=banjar-atcs-41"
+    },
+    {
+     "nama": "GARUDA",
+     "lokasi": "GARUDA",
+     "stream": "",
+     "lat": -7.37121,
+     "lon": 108.541858,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=banjar-atcs-6"
+    },
+    {
+     "nama": "Gang Holil CIMENYAN",
+     "lokasi": "Gang Holil CIMENYAN",
+     "stream": "",
+     "lat": -7.3735,
+     "lon": 108.539181,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=banjar-atcs-11"
+    },
+    {
+     "nama": "Lapang Bakti 1",
+     "lokasi": "Lapang Bakti 1",
+     "stream": "",
+     "lat": -7.369355,
+     "lon": 108.534215,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=banjar-atcs-33"
+    },
+    {
+     "nama": "Lapang Bakti 2",
+     "lokasi": "Lapang Bakti 2",
+     "stream": "",
+     "lat": -7.369461,
+     "lon": 108.53414,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=banjar-atcs-34"
+    },
+    {
      "nama": "PA. KOTA BANJAR - KANTIN/MUSHOLA/HALAMAN PARKIR",
      "lokasi": "PA. KOTA BANJAR (KANTIN/MUSHOLA/HALAMAN PARKIR)",
      "stream": "",
@@ -37849,6 +38022,171 @@
      "kategori": "pengadilan",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=badilag-liveapp-581640049757248801078089"
+    },
+    {
+     "nama": "PENDOPO KOTA BANJAR",
+     "lokasi": "PENDOPO KOTA BANJAR",
+     "stream": "",
+     "lat": -7.36927,
+     "lon": 108.541457,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=banjar-atcs-40"
+    },
+    {
+     "nama": "PUSDAI",
+     "lokasi": "PUSDAI",
+     "stream": "",
+     "lat": -7.361712,
+     "lon": 108.533912,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=banjar-atcs-37"
+    },
+    {
+     "nama": "SETDA KOTA BANJAR",
+     "lokasi": "SETDA KOTA BANJAR",
+     "stream": "",
+     "lat": -7.362586,
+     "lon": 108.560414,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=banjar-atcs-3"
+    },
+    {
+     "nama": "SIMPANG DJARUM",
+     "lokasi": "SIMPANG DJARUM",
+     "stream": "",
+     "lat": -7.369612,
+     "lon": 108.535973,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=banjar-atcs-13"
+    },
+    {
+     "nama": "SIMPANG GARDU ARAH BANJAR",
+     "lokasi": "SIMPANG GARDU ARAH BANJAR",
+     "stream": "",
+     "lat": -7.374103479690305,
+     "lon": 108.51961885112381,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=banjar-atcs-57"
+    },
+    {
+     "nama": "SIMPANG GARDU ARAH CIMARAGAS",
+     "lokasi": "SIMPANG GARDU ARAH CIMARAGAS",
+     "stream": "",
+     "lat": -7.374103479690305,
+     "lon": 108.51961885112381,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=banjar-atcs-53"
+    },
+    {
+     "nama": "SIMPANG TSANAWIYAH",
+     "lokasi": "SIMPANG TSANAWIYAH",
+     "stream": "",
+     "lat": -7.366291,
+     "lon": 108.534516,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=banjar-atcs-36"
+    },
+    {
+     "nama": "SINGAPERBANGSA",
+     "lokasi": "SINGAPERBANGSA",
+     "stream": "",
+     "lat": -7.369598,
+     "lon": 108.550199,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=banjar-atcs-15"
+    },
+    {
+     "nama": "SINGAPERBANGSA 2",
+     "lokasi": "SINGAPERBANGSA 2",
+     "stream": "",
+     "lat": -7.369598,
+     "lon": 108.550199,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=banjar-atcs-61"
+    },
+    {
+     "nama": "SMAN 1 BANJAR",
+     "lokasi": "SMAN 1 BANJAR",
+     "stream": "",
+     "lat": -7.372052,
+     "lon": 108.527189,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=banjar-atcs-14"
+    },
+    {
+     "nama": "SOPONYONO",
+     "lokasi": "SOPONYONO",
+     "stream": "",
+     "lat": -7.374259,
+     "lon": 108.541091,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=banjar-atcs-7"
+    },
+    {
+     "nama": "Simpang H. Ayo Kota Banjar",
+     "lokasi": "Simpang H. Ayo Kota Banjar, Kota Banjar",
+     "stream": "",
+     "lat": -7.37103,
+     "lon": 108.539494,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=banjar-atcs-12"
+    },
+    {
+     "nama": "TANJUNGSUKUR ARAH PANGANDARAN",
+     "lokasi": "TANJUNGSUKUR ARAH PANGANDARAN",
+     "stream": "",
+     "lat": -7.386187645126776,
+     "lon": 108.53969221872023,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=banjar-atcs-56"
+    },
+    {
+     "nama": "TUGU BATAS JABAR ARAH BANJAR",
+     "lokasi": "TUGU BATAS JABAR ARAH BANJAR",
+     "stream": "",
+     "lat": -7.346056,
+     "lon": 108.581769,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=banjar-atcs-22"
+    },
+    {
+     "nama": "TUGU BATAS JABAR ARAH JATENG",
+     "lokasi": "TUGU BATAS JABAR ARAH JATENG",
+     "stream": "",
+     "lat": -7.369868,
+     "lon": 108.541943,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=banjar-atcs-31"
     }
    ]
   },
@@ -38283,17 +38621,6 @@
      "kategori": "jalan",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=bogor-bsw-204"
-    },
-    {
-     "nama": "LAWANG SEKETENG",
-     "lokasi": "JALAN SURYA KENCANA DEPAN LAWANG SEKETENG, Kota Bogor, Jawa Barat",
-     "stream": "",
-     "lat": -6.595,
-     "lon": 106.816,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=bogor-bsw-100"
     },
     {
      "nama": "Lapangan Sempur - Kota Bogor",
@@ -39277,28 +39604,6 @@
      "tautan": "https://cctvnusantara.com/embed?cam=depok-dishub-2022802"
     },
     {
-     "nama": "Pesona Khayangan",
-     "lokasi": "Kawasan Pesona Khayangan, Kota Depok",
-     "stream": "",
-     "lat": -6.3827477,
-     "lon": 106.829991,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=depok-dishub-20228028"
-    },
-    {
-     "nama": "Pesona Khayangan 2",
-     "lokasi": "Kawasan Pesona Khayangan 2, Kota Depok",
-     "stream": "",
-     "lat": -6.382459,
-     "lon": 106.829999,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=depok-dishub-20228029"
-    },
-    {
      "nama": "SP BBM A",
      "lokasi": "Kawasan SP BBM A, Kota Depok",
      "stream": "",
@@ -39310,15 +39615,15 @@
      "tautan": "https://cctvnusantara.com/embed?cam=depok-dishub-2022808"
     },
     {
-     "nama": "SP GDC",
-     "lokasi": "Kawasan SP GDC, Kota Depok",
+     "nama": "SP JATIJAJAR 2",
+     "lokasi": "Kawasan SP JATIJAJAR 2, Kota Depok",
      "stream": "",
-     "lat": -6.410489012427,
-     "lon": 106.816621782822,
+     "lat": -6.4101849,
+     "lon": 106.8605206,
      "tipe": "hls",
      "kategori": "jalan",
      "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=depok-dishub-20228057"
+     "tautan": "https://cctvnusantara.com/embed?cam=depok-dishub-20228068"
     },
     {
      "nama": "SP JEMBATAN STINK",
@@ -39365,28 +39670,6 @@
      "tautan": "https://cctvnusantara.com/embed?cam=depok-dishub-2022803"
     },
     {
-     "nama": "SP PEKAPURAN 1",
-     "lokasi": "Kawasan SP PEKAPURAN 1, Kota Depok",
-     "stream": "",
-     "lat": -6.385272,
-     "lon": 106.867415,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=depok-dishub-20228012"
-    },
-    {
-     "nama": "SP RADEN SALEH",
-     "lokasi": "Kawasan SP RADEN SALEH, Kota Depok",
-     "stream": "",
-     "lat": -6.404231,
-     "lon": 106.840778,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=depok-dishub-20228052"
-    },
-    {
      "nama": "SP SEKTOR MELATI",
      "lokasi": "Kawasan SP SEKTOR MELATI, Kota Depok",
      "stream": "",
@@ -39420,48 +39703,26 @@
      "tautan": "https://cctvnusantara.com/embed?cam=depok-dishub-10109034"
     },
     {
-     "nama": "Simpang Parung Bingung (Jl. Raya Sawangan x Jl. Meruyung)",
-     "lokasi": "Simpang Parung Bingung, Rangkapan Jaya Baru, Pancoran Mas, Depok",
+     "nama": "Simpang GDC 2",
+     "lokasi": "Kawasan Simpang GDC 2, Kota Depok",
      "stream": "",
-     "lat": -6.4025,
-     "lon": 106.7725,
+     "lat": -6.410657221182,
+     "lon": 106.816747368967,
      "tipe": "hls",
      "kategori": "jalan",
      "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=depok-sawangan-parung-bingung"
+     "tautan": "https://cctvnusantara.com/embed?cam=depok-dishub-10109035"
     },
     {
-     "nama": "Taman Beji Timur",
-     "lokasi": "Kawasan Taman Beji Timur, Kota Depok",
+     "nama": "Simpang Juanda - Margonda (Pertigaan Lampu Merah Juanda)",
+     "lokasi": "Jl. Ir. H. Juanda x Jl. Margonda Raya, Kemiri Muka, Beji, Depok",
      "stream": "",
-     "lat": -6.381805,
-     "lon": 106.822055,
+     "lat": -6.3785,
+     "lon": 106.8315,
      "tipe": "hls",
      "kategori": "jalan",
      "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=depok-dishub-10301844"
-    },
-    {
-     "nama": "Taman Jawa Beji",
-     "lokasi": "Kawasan Taman Jawa Beji, Kota Depok",
-     "stream": "",
-     "lat": -6.3847,
-     "lon": 106.8122,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=depok-dishub-10301829"
-    },
-    {
-     "nama": "Taman Tapos 1",
-     "lokasi": "Kawasan Taman Tapos 1, Kota Depok",
-     "stream": "",
-     "lat": -6.432147591723,
-     "lon": 106.886423738782,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=depok-dishub-10301876"
+     "tautan": "https://cctvnusantara.com/embed?cam=depok-juanda-margonda"
     }
    ]
   },
@@ -39471,17 +39732,6 @@
    "provinsi": "Jawa Barat",
    "sumber": "CCTV Nusantara",
    "kamera": [
-    {
-     "nama": "Gerbang Pemda",
-     "lokasi": "Gerbang Utama Pemda Kab. Tasikmalaya",
-     "stream": "",
-     "lat": -7.3519,
-     "lon": 108.1112,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": "Dishubkominfo Kabupaten Tasikmalaya",
-     "tautan": "https://cctvnusantara.com/embed?cam=tasikmalayakab-gerbang-pemda"
-    },
     {
      "nama": "Jl Raya Depan DISHUBKOMINFO",
      "lokasi": "Jl. Raya Timur Kp. Gandrung, Cintaraja, Kec. Singaparna, Kabupaten Tasikmalaya, Jawa Barat 46417",
@@ -42073,17 +42323,6 @@
      "kategori": "tol",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=binamarga-tol-cibitung-cilincing-19"
-    },
-    {
-     "nama": "Tol Palikanci - (Palimanan-Kanci) REST AREA KM 207A COUNT OUT",
-     "lokasi": "Tol Palikanci, (Palimanan-Kanci) REST AREA KM 207A COUNT OUT",
-     "stream": "",
-     "lat": -6.7272,
-     "lon": 108.5264,
-     "tipe": "hls",
-     "kategori": "tol",
-     "sumber": "Bina Marga PU",
-     "tautan": "https://cctvnusantara.com/embed?cam=binamarga-tol-palimanan-kanci-14"
     }
    ]
   },
@@ -43462,6 +43701,28 @@
      "tautan": "https://cctvnusantara.com/embed?cam=demakkab-livecctv_95"
     },
     {
+     "nama": "PEREMPATAN BULUSARI SAYUNG [1]",
+     "lokasi": "PEREMPATAN BULUSARI SAYUNG [1] (Kabupaten Demak)",
+     "stream": "",
+     "lat": -6.987626,
+     "lon": 110.528462,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": "demakkab-livecctv",
+     "tautan": "https://cctvnusantara.com/embed?cam=demakkab-livecctv_66"
+    },
+    {
+     "nama": "PEREMPATAN BULUSARI SAYUNG [2]",
+     "lokasi": "PEREMPATAN BULUSARI SAYUNG [2] (Kabupaten Demak)",
+     "stream": "",
+     "lat": -6.987626,
+     "lon": 110.528462,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": "demakkab-livecctv",
+     "tautan": "https://cctvnusantara.com/embed?cam=demakkab-livecctv_67"
+    },
+    {
      "nama": "PEREMPATAN DESA BUNGO TEMPEL [1]",
      "lokasi": "PEREMPATAN DESA BUNGO TEMPEL [1] (Kabupaten Demak)",
      "stream": "",
@@ -43581,28 +43842,6 @@
      "kategori": "transportasi",
      "sumber": "demakkab-livecctv",
      "tautan": "https://cctvnusantara.com/embed?cam=demakkab-livecctv_35"
-    },
-    {
-     "nama": "PEREMPATAN TUGU PAMONGAN GUNTUR [01]",
-     "lokasi": "PEREMPATAN TUGU PAMONGAN GUNTUR [01] (Kabupaten Demak)",
-     "stream": "",
-     "lat": -7.005449,
-     "lon": 110.60144,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": "demakkab-livecctv",
-     "tautan": "https://cctvnusantara.com/embed?cam=demakkab-livecctv_68"
-    },
-    {
-     "nama": "PEREMPATAN TUGU PAMONGAN GUNTUR [02]",
-     "lokasi": "PEREMPATAN TUGU PAMONGAN GUNTUR [02] (Kabupaten Demak)",
-     "stream": "",
-     "lat": -7.005449,
-     "lon": 110.60144,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": "demakkab-livecctv",
-     "tautan": "https://cctvnusantara.com/embed?cam=demakkab-livecctv_69"
     },
     {
      "nama": "PERTIGAAN DEPAN PASAR BINTORO DEMAK [01]",
@@ -46016,6 +46255,39 @@
    "sumber": "CCTV Nusantara",
    "kamera": [
     {
+     "nama": "CCTV Kaloran",
+     "lokasi": "CCTV berlokasi di Kaloran",
+     "stream": "",
+     "lat": -7.2688361,
+     "lon": 110.2431882,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=temanggung-8a7d6c5b-4e3f-4b21-9c10-2f3e4d5c1515"
+    },
+    {
+     "nama": "CCTV Kandangan",
+     "lokasi": "CCTV berlokasi di Tugu Kandangan",
+     "stream": "",
+     "lat": -7.2543551,
+     "lon": 110.1856665,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=temanggung-e1f4a6b8-9c2d-4a0e-9b55-7c8d9e0f1212"
+    },
+    {
+     "nama": "CCTV Maron",
+     "lokasi": "CCTV berlokasi di pertigaan Maron",
+     "stream": "",
+     "lat": -7.2990237,
+     "lon": 110.1776206,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=temanggung-6b9f0c8a-1e7d-4f2b-8a91-0d3c5e6f1313"
+    },
+    {
      "nama": "CCTV Perempatan BCA",
      "lokasi": "CCTV berlokasi di Perempatan BCA Temanggung",
      "stream": "",
@@ -46102,17 +46374,6 @@
      "kategori": "pengadilan",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=badilag-liveapp-507955884947768718195484"
-    },
-    {
-     "nama": "Pikatan",
-     "lokasi": "CCTV berlokasi di Pikatan",
-     "stream": "",
-     "lat": -7.3356182,
-     "lon": 110.1812169,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": "Diskominfo Kab. Temanggung",
-     "tautan": "https://cctvnusantara.com/embed?cam=temanggung-pikatan"
     }
    ]
   },
@@ -46525,28 +46786,6 @@
      "kategori": "jalan",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=wonosobo-54"
-    },
-    {
-     "nama": "TITIK 0 DIENG - CCTV BALAI DESA DIENG 1",
-     "lokasi": "Kawasan TITIK 0 DIENG, Kabupaten Wonosobo",
-     "stream": "",
-     "lat": -7.20427426,
-     "lon": 109.9112606,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=wonosobo-40"
-    },
-    {
-     "nama": "TITIK 0 DIENG - CCTV BALAI DESA DIENG 2",
-     "lokasi": "Kawasan TITIK 0 DIENG, Kabupaten Wonosobo",
-     "stream": "",
-     "lat": -7.20427426,
-     "lon": 109.9112606,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=wonosobo-41"
     },
     {
      "nama": "TPR GARUNG - CCTV 1",
@@ -47302,6 +47541,39 @@
      "tautan": "https://cctvnusantara.com/embed?cam=pekalongan-a561e384-0"
     },
     {
+     "nama": "ATCS Jl. Mansyur SMA Muhammadiyah-Selatan",
+     "lokasi": "Kota Pekalongan - ATCS Jl. Mansyur SMA Muhammadiyah-Selatan, Kota Pekalongan, Jawa Tengah",
+     "stream": "",
+     "lat": -6.895634,
+     "lon": 109.66613,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=pekalongan-a561e384-3"
+    },
+    {
+     "nama": "ATCS Jl. Mansyur-SMA Muhammadiyah-Timur",
+     "lokasi": "Kota Pekalongan - ATCS Jl. Mansyur-SMA Muhammadiyah-Timur, Kota Pekalongan, Jawa Tengah",
+     "stream": "",
+     "lat": -6.895541104619861,
+     "lon": 109.66625089091664,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=pekalongan-a561e384-2"
+    },
+    {
+     "nama": "ATCS Ponolawen PTZ",
+     "lokasi": "Kota Pekalongan - ATCS Ponolawen PTZ, Kota Pekalongan, Jawa Tengah",
+     "stream": "",
+     "lat": -6.898416,
+     "lon": 109.665246,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=pekalongan-a23d134a-0"
+    },
+    {
      "nama": "ATCS Ponolawen Timur",
      "lokasi": "Kota Pekalongan - ATCS Ponolawen Timur, Kota Pekalongan, Jawa Tengah",
      "stream": "",
@@ -47344,6 +47616,28 @@
      "kategori": "jalan",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=pekalongan-204f7718-2"
+    },
+    {
+     "nama": "ATCS Simpang Ahmad Yani PTZ",
+     "lokasi": "Kota Pekalongan - ATCS Simpang Ahmad Yani PTZ, Kota Pekalongan, Jawa Tengah",
+     "stream": "",
+     "lat": -6.90199,
+     "lon": 109.683868,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=pekalongan-204f7718-1"
+    },
+    {
+     "nama": "ATCS Simpang Alun Alun Barat",
+     "lokasi": "Kota Pekalongan - ATCS Simpang Alun Alun Barat, Kota Pekalongan, Jawa Tengah",
+     "stream": "",
+     "lat": -6.889419,
+     "lon": 109.675771,
+     "tipe": "hls",
+     "kategori": "publik",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=pekalongan-29695ac1-1"
     },
     {
      "nama": "ATCS Simpang Alun Alun PTZ",
@@ -47456,6 +47750,17 @@
      "tautan": "https://cctvnusantara.com/embed?cam=pekalongan-442c3e59-2"
     },
     {
+     "nama": "ATCS Simpang Grogolan Utara 2",
+     "lokasi": "Kota Pekalongan - ATCS Simpang Grogolan Utara 2, Kota Pekalongan, Jawa Tengah",
+     "stream": "",
+     "lat": -6.900970674706162,
+     "lon": 109.67897052299686,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=pekalongan-442c3e59-4"
+    },
+    {
      "nama": "ATCS Simpang Grosir Setono PTZ",
      "lokasi": "Kota Pekalongan - ATCS Simpang Grosir Setono PTZ, Kota Pekalongan, Jawa Tengah",
      "stream": "",
@@ -47509,6 +47814,17 @@
      "kategori": "jalan",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=pekalongan-390c6bc2-1"
+    },
+    {
+     "nama": "ATCS Simpang Pusri Barat",
+     "lokasi": "Kota Pekalongan - ATCS Simpang Pusri Barat, Kota Pekalongan, Jawa Tengah",
+     "stream": "",
+     "lat": -6.889324714277739,
+     "lon": 109.65941211836324,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=pekalongan-b05ef4db-2"
     },
     {
      "nama": "ATCS Simpang Pusri Selatan",
@@ -47962,6 +48278,17 @@
      "tautan": "https://cctvnusantara.com/embed?cam=badilag-liveapp-393481519662641806361164"
     },
     {
+     "nama": "Perempatan Kominfo 1",
+     "lokasi": "Perempatan depan Kantor Diskominfo, Kota Pekalongan, Jawa Tengah",
+     "stream": "",
+     "lat": -6.89606,
+     "lon": 109.662966,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=pekalongan-perempatan-kominfo-1"
+    },
+    {
      "nama": "Perempatan Kominfo 2",
      "lokasi": "Perempatan depan Kantor Diskominfo, Kota Pekalongan, Jawa Tengah",
      "stream": "",
@@ -47971,6 +48298,17 @@
      "kategori": "jalan",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=pekalongan-perempatan-kominfo-2"
+    },
+    {
+     "nama": "Pertigaan Podosugih Utara",
+     "lokasi": "Pertigaan Podosugih Utara, Kota Pekalongan, Jawa Tengah",
+     "stream": "",
+     "lat": -6.8948,
+     "lon": 109.664752,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=pekalongan-pertigaan-podosugih-utara"
     }
    ]
   },
@@ -50131,17 +50469,6 @@
      "tautan": "https://cctvnusantara.com/embed?cam=sukoharjo-proliman-2"
     },
     {
-     "nama": "Puskesmas Grogol",
-     "lokasi": "Puskesmas Grogol, Kabupaten Sukoharjo, Jawa Tengah",
-     "stream": "",
-     "lat": -7.600085812463333,
-     "lon": 110.81949451038427,
-     "tipe": "snapshot",
-     "kategori": "publik",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=sukoharjo-puskesmas-grogol"
-    },
-    {
      "nama": "Simpang 4 Kartasura",
      "lokasi": "Simpang 4 Kartasura, Kabupaten Sukoharjo, Jawa Tengah",
      "stream": "",
@@ -50241,17 +50568,6 @@
      "tautan": "https://cctvnusantara.com/embed?cam=sukoharjo-simpang-tengklik"
     },
     {
-     "nama": "Simpang The Park",
-     "lokasi": "Simpang The Park, Kabupaten Sukoharjo, Jawa Tengah",
-     "stream": "",
-     "lat": -7.599119498500684,
-     "lon": 110.81472517740285,
-     "tipe": "snapshot",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=sukoharjo-simpang-the-park"
-    },
-    {
      "nama": "Simpang Univet",
      "lokasi": "Simpang Univet, Kabupaten Sukoharjo, Jawa Tengah",
      "stream": "",
@@ -50272,6 +50588,17 @@
      "kategori": "publik",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=sukoharjo-terminal-sukoharjo"
+    },
+    {
+     "nama": "Underpass",
+     "lokasi": "Underpass, Kabupaten Sukoharjo, Jawa Tengah",
+     "stream": "",
+     "lat": -7.566894132940488,
+     "lon": 110.77737593449984,
+     "tipe": "snapshot",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=sukoharjo-underpass"
     },
     {
      "nama": "Utara POM Bulakrejo",
@@ -51076,17 +51403,6 @@
      "tautan": "https://cctvnusantara.com/embed?cam=binamarga-tol-pejagan-pemalang-28"
     },
     {
-     "nama": "Tol Pejagan - Pemalang - TI 282 JALUR B",
-     "lokasi": "Tol Pejagan - Pemalang, TI 282 JALUR B",
-     "stream": "",
-     "lat": -6.8642,
-     "lon": 109.0091,
-     "tipe": "hls",
-     "kategori": "tol",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=binamarga-tol-pejagan-pemalang-27"
-    },
-    {
      "nama": "Tol Pejagan - Pemalang - TI 294 JALUR B",
      "lokasi": "Tol Pejagan - Pemalang, TI 294 JALUR B",
      "stream": "",
@@ -51096,17 +51412,6 @@
      "kategori": "tol",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=binamarga-tol-pejagan-pemalang-22"
-    },
-    {
-     "nama": "Tol Pemalang - Batang - KM 307",
-     "lokasi": "Tol Pemalang - Batang, KM 307",
-     "stream": "",
-     "lat": -6.915,
-     "lon": 109.395,
-     "tipe": "hls",
-     "kategori": "tol",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=binamarga-tol-pemalang-batang-4"
     },
     {
      "nama": "Tol Pemalang - Batang - KM 344",
@@ -52142,6 +52447,17 @@
      "tautan": "https://cctvnusantara.com/embed?cam=bangkalankab-puskesmas-blega"
     },
     {
+     "nama": "Puskesmas Burneh",
+     "lokasi": "Puskesmas Burneh (Kabupaten Bangkalan)",
+     "stream": "",
+     "lat": -7.054592113744164,
+     "lon": 112.78675276402461,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": "bangkalan-kab-cctv",
+     "tautan": "https://cctvnusantara.com/embed?cam=bangkalankab-puskesmas-burneh"
+    },
+    {
      "nama": "Puskesmas Galis",
      "lokasi": "Puskesmas Galis (Kabupaten Bangkalan)",
      "stream": "",
@@ -52208,6 +52524,17 @@
      "tautan": "https://cctvnusantara.com/embed?cam=bangkalankab-puskesmas-kokop"
     },
     {
+     "nama": "Puskesmas Konang",
+     "lokasi": "Puskesmas Konang (Kabupaten Bangkalan)",
+     "stream": "",
+     "lat": -7.076846691778724,
+     "lon": 113.0918358960314,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": "bangkalan-kab-cctv",
+     "tautan": "https://cctvnusantara.com/embed?cam=bangkalankab-puskesmas-konang"
+    },
+    {
      "nama": "Puskesmas Kwanyar",
      "lokasi": "Puskesmas Kwanyar (Kabupaten Bangkalan)",
      "stream": "",
@@ -52219,6 +52546,17 @@
      "tautan": "https://cctvnusantara.com/embed?cam=bangkalankab-puskesmas-kwanyar"
     },
     {
+     "nama": "Puskesmas Sepulu",
+     "lokasi": "Puskesmas Sepulu (Kabupaten Bangkalan)",
+     "stream": "",
+     "lat": -6.891653624523006,
+     "lon": 112.9600566239089,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": "bangkalan-kab-cctv",
+     "tautan": "https://cctvnusantara.com/embed?cam=bangkalankab-puskesmas-sepulu"
+    },
+    {
      "nama": "Puskesmas Sukolilo",
      "lokasi": "Puskesmas Sukolilo (Kabupaten Bangkalan)",
      "stream": "",
@@ -52228,6 +52566,17 @@
      "kategori": "jalan",
      "sumber": "bangkalan-kab-cctv",
      "tautan": "https://cctvnusantara.com/embed?cam=bangkalankab-puskesmas-sukolilo"
+    },
+    {
+     "nama": "Puskesmas Tragah",
+     "lokasi": "Puskesmas Tragah (Kabupaten Bangkalan)",
+     "stream": "",
+     "lat": -7.0990329795095155,
+     "lon": 112.82584194879713,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": "bangkalan-kab-cctv",
+     "tautan": "https://cctvnusantara.com/embed?cam=bangkalankab-puskesmas-tragah"
     },
     {
      "nama": "RS Syamrabu Poli Dalam",
@@ -54177,6 +54526,17 @@
      "tautan": "https://cctvnusantara.com/embed?cam=nganjuk-213"
     },
     {
+     "nama": "Berbek Traffic Light Selatan",
+     "lokasi": "Kabupaten Nganjuk - Berbek Selatan",
+     "stream": "",
+     "lat": -7.660879,
+     "lon": 111.870294,
+     "tipe": "hls",
+     "kategori": "kota",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=nganjuk-194"
+    },
+    {
      "nama": "Berbek Traffic Light Utara",
      "lokasi": "Kabupaten Nganjuk - Berbek Utara",
      "stream": "",
@@ -54804,6 +55164,17 @@
      "tautan": "https://cctvnusantara.com/embed?cam=nganjuk-160"
     },
     {
+     "nama": "Kertosono Barat",
+     "lokasi": "Kabupaten Nganjuk - barat",
+     "stream": "",
+     "lat": -7.601125,
+     "lon": 112.103694,
+     "tipe": "hls",
+     "kategori": "kota",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=nganjuk-75"
+    },
+    {
      "nama": "Kertosono Pos GatSu Barat",
      "lokasi": "Kabupaten Nganjuk - Kertosono Pos GatSu Barat",
      "stream": "",
@@ -54835,6 +55206,39 @@
      "kategori": "kota",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=nganjuk-305"
+    },
+    {
+     "nama": "Kertosono Selatan",
+     "lokasi": "Kabupaten Nganjuk - selatan",
+     "stream": "",
+     "lat": -7.601383,
+     "lon": 112.103952,
+     "tipe": "hls",
+     "kategori": "kota",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=nganjuk-78"
+    },
+    {
+     "nama": "Kertosono Timur",
+     "lokasi": "Kabupaten Nganjuk - timur",
+     "stream": "",
+     "lat": -7.601286,
+     "lon": 112.10424,
+     "tipe": "hls",
+     "kategori": "kota",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=nganjuk-76"
+    },
+    {
+     "nama": "Kertosono Utara",
+     "lokasi": "Kabupaten Nganjuk - utara",
+     "stream": "",
+     "lat": -7.601007,
+     "lon": 112.104101,
+     "tipe": "hls",
+     "kategori": "kota",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=nganjuk-77"
     },
     {
      "nama": "Masjid Barat- Desa Kalianyar Ngronggot",
@@ -56525,17 +56929,6 @@
      "tautan": "https://cctvnusantara.com/embed?cam=sidoarjo-atcs-25"
     },
     {
-     "nama": "DEPAN PT ECCO ARAH UTARA",
-     "lokasi": "DEPAN PT ECCO ARAH UTARA (Kabupaten Sidoarjo)",
-     "stream": "",
-     "lat": -7.473658,
-     "lon": 112.715404,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": "Pantau Embong ATCS Sidoarjo",
-     "tautan": "https://cctvnusantara.com/embed?cam=sidoarjo-atcs-66"
-    },
-    {
      "nama": "DEPAN TERMINAL BUNGURASIH PABRIK PAKU C1",
      "lokasi": "DEPAN TERMINAL BUNGURASIH PABRIK PAKU C1 (Kabupaten Sidoarjo)",
      "stream": "",
@@ -56578,6 +56971,17 @@
      "kategori": "jalan",
      "sumber": "CCTV Kab. Sidoarjo",
      "tautan": "https://cctvnusantara.com/embed?cam=sidoarjo-123"
+    },
+    {
+     "nama": "Dinas Kependudukan dan Pencatatan Sipil",
+     "lokasi": "Dinas Kependudukan dan Pencatatan Sipil (Kabupaten Sidoarjo)",
+     "stream": "",
+     "lat": -7.448578132753956,
+     "lon": 112.7167296551831,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": "CCTV Kab. Sidoarjo",
+     "tautan": "https://cctvnusantara.com/embed?cam=sidoarjo-13"
     },
     {
      "nama": "Dinas Kesehatan",
@@ -57007,17 +57411,6 @@
      "kategori": "jalan",
      "sumber": "CCTV Kab. Sidoarjo",
      "tautan": "https://cctvnusantara.com/embed?cam=sidoarjo-56"
-    },
-    {
-     "nama": "Kec. Tulangan",
-     "lokasi": "Kec. Tulangan (Kabupaten Sidoarjo)",
-     "stream": "",
-     "lat": -7.483106954339436,
-     "lon": 112.64991973488024,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": "CCTV Kab. Sidoarjo",
-     "tautan": "https://cctvnusantara.com/embed?cam=sidoarjo-50"
     },
     {
      "nama": "Kec. Waru",
@@ -57482,28 +57875,6 @@
      "tautan": "https://cctvnusantara.com/embed?cam=sidoarjo-atcs-73"
     },
     {
-     "nama": "SIMPANG 4 SERUNI C1",
-     "lokasi": "SIMPANG 4 SERUNI C1, Kabupaten Sidoarjo, Jawa Timur",
-     "stream": "",
-     "lat": -7.399408,
-     "lon": 112.727162,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": "Pantau Embong ATCS Sidoarjo",
-     "tautan": "https://cctvnusantara.com/embed?cam=sidoarjo-atcs-11"
-    },
-    {
-     "nama": "SIMPANG 4 SERUNI C2",
-     "lokasi": "SIMPANG 4 SERUNI C2, Kabupaten Sidoarjo, Jawa Timur",
-     "stream": "",
-     "lat": -7.399438,
-     "lon": 112.727198,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": "Pantau Embong ATCS Sidoarjo",
-     "tautan": "https://cctvnusantara.com/embed?cam=sidoarjo-atcs-12"
-    },
-    {
      "nama": "SIMPANG 4 TRUNOJOYO",
      "lokasi": "SIMPANG 4 TRUNOJOYO (Kabupaten Sidoarjo)",
      "stream": "",
@@ -57677,17 +58048,6 @@
      "tautan": "https://cctvnusantara.com/embed?cam=situbondo-2"
     },
     {
-     "nama": "Dishub Situbondo - Simpang Alun-Alun Situbondo",
-     "lokasi": "Kabupaten Situbondo - Simpang Alun-Alun Situbondo",
-     "stream": "",
-     "lat": -7.705959,
-     "lon": 114.005857,
-     "tipe": "snapshot",
-     "kategori": "publik",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=situbondo-26"
-    },
-    {
      "nama": "Dishub Situbondo - Simpang Besuki",
      "lokasi": "Kabupaten Situbondo - Simpang Besuki",
      "stream": "",
@@ -57697,28 +58057,6 @@
      "kategori": "jalan",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=situbondo-19"
-    },
-    {
-     "nama": "Dishub Situbondo - Simpang Kapongan",
-     "lokasi": "Kabupaten Situbondo - Simpang Kapongan",
-     "stream": "",
-     "lat": -7.690676,
-     "lon": 114.063471,
-     "tipe": "snapshot",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=situbondo-12"
-    },
-    {
-     "nama": "Dishub Situbondo - Simpang Tiga PG Panji",
-     "lokasi": "Kabupaten Situbondo - Simpang Tiga PG Panji",
-     "stream": "",
-     "lat": -7.697118,
-     "lon": 114.032427,
-     "tipe": "snapshot",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=situbondo-11"
     },
     {
      "nama": "PA. SITUBONDO - KANTIN/MUSHOLA/HALAMAN PARKIR",
@@ -58101,17 +58439,6 @@
      "kategori": "publik",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=wiraraja-madura-16"
-    },
-    {
-     "nama": "Universitas Wiraraja - Parkir Lab FIK arah barat",
-     "lokasi": "Kampus Universitas Wiraraja, Sumenep, Madura - Parkir Lab FIK arah barat",
-     "stream": "",
-     "lat": -7.0433410222813,
-     "lon": 113.8458754923,
-     "tipe": "hls",
-     "kategori": "publik",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=wiraraja-madura-23"
     },
     {
      "nama": "Universitas Wiraraja - Parkir Lab FIK arah timur",
@@ -63459,6 +63786,17 @@
      "tautan": "https://cctvnusantara.com/embed?cam=binamarga-tol-probolinggo-banyuwangi-12"
     },
     {
+     "nama": "Tol Probowangi - JPB KM 872+100",
+     "lokasi": "Tol Probowangi, JPB KM 872+100",
+     "stream": "",
+     "lat": -7.7682,
+     "lon": 113.42540000000001,
+     "tipe": "hls",
+     "kategori": "tol",
+     "sumber": "Bina Marga PU",
+     "tautan": "https://cctvnusantara.com/embed?cam=binamarga-tol-probolinggo-banyuwangi-13"
+    },
+    {
      "nama": "Tol Probowangi - JPB KM 878+700",
      "lokasi": "Tol Probowangi, JPB KM 878+700",
      "stream": "",
@@ -63479,6 +63817,17 @@
      "kategori": "tol",
      "sumber": "Bina Marga PU",
      "tautan": "https://cctvnusantara.com/embed?cam=binamarga-tol-probolinggo-banyuwangi-7"
+    },
+    {
+     "nama": "Tol Probowangi - JPB KM 886+700",
+     "lokasi": "Tol Probowangi, JPB KM 886+700",
+     "stream": "",
+     "lat": -7.7762,
+     "lon": 113.4174,
+     "tipe": "hls",
+     "kategori": "tol",
+     "sumber": "Bina Marga PU",
+     "tautan": "https://cctvnusantara.com/embed?cam=binamarga-tol-probolinggo-banyuwangi-5"
     },
     {
      "nama": "Tol Probowangi - JPB KM IC Situbondo Barat",
@@ -63883,6 +64232,17 @@
      "kategori": "jalan",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=denpasar-hasanudin-sumatera-34"
+    },
+    {
+     "nama": "Jalan Gunung Agung",
+     "lokasi": "Ruas Jalan Gunung Agung, Kota Denpasar, Bali",
+     "stream": "",
+     "lat": -8.653456,
+     "lon": 115.204221,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=denpasar-jalan-gunung-agung-39"
     },
     {
      "nama": "Kamboja - Angsoka",
@@ -64534,6 +64894,17 @@
      "tautan": "https://cctvnusantara.com/embed?cam=denpasar-simpang-gunung-agung-0"
     },
     {
+     "nama": "Simpang Gunung Salak",
+     "lokasi": "Simpang Teuku Umar Barat - Gunung Salak, Kota Denpasar, Bali",
+     "stream": "",
+     "lat": -8.673437,
+     "lon": 115.180975,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=denpasar-simpang-gunung-salak-1"
+    },
+    {
      "nama": "Simpang Kapten Agung",
      "lokasi": "Simpang Surapati - Kapten Agung, Kota Denpasar, Bali",
      "stream": "",
@@ -64699,6 +65070,17 @@
      "tautan": "https://cctvnusantara.com/embed?cam=denpasar-simpang-sedap-malam-15"
     },
     {
+     "nama": "Simpang Soputan",
+     "lokasi": "Simpang Imam Bonjol - Gunung Soputan, Kota Denpasar, Bali",
+     "stream": "",
+     "lat": -8.68923,
+     "lon": 115.191711,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=denpasar-simpang-soputan-2"
+    },
+    {
      "nama": "Simpang Trengguli",
      "lokasi": "Simpang Gatot Subroto - Trenggana, Kota Denpasar, Bali",
      "stream": "",
@@ -64730,17 +65112,6 @@
      "kategori": "jalan",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=denpasar-simpang-ubung-1-8"
-    },
-    {
-     "nama": "Simpang Udayana",
-     "lokasi": "Simpang Udayana, Kabupaten Buleleng, Bali",
-     "stream": "https://shinobi.bulelengkab.go.id/Amk60KFacq87lQMvTCMHu17u00ONuC/mp4/admin/jRuL9udZUp80/s.mp4",
-     "lat": -8.1148627,
-     "lon": 115.0910133,
-     "tipe": "iframe",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=buleleng-simpang-udayana"
     },
     {
      "nama": "Simpang Waribang",
@@ -64888,7 +65259,7 @@
    ]
   },
   {
-   "nama": "Kabupaten Dompu",
+   "nama": "Kabupaten Lombok Timur",
    "pulau": "Nusa Tenggara",
    "provinsi": "Nusa Tenggara Barat",
    "sumber": "CCTV Nusantara",
@@ -64991,6 +65362,28 @@
      "kategori": "pengadilan",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=badilag-liveapp-340592175507412248237986"
+    },
+    {
+     "nama": "PA. SELONG - KANTIN/MUSHOLA/HALAMAN PARKIR",
+     "lokasi": "PA. SELONG (KANTIN/MUSHOLA/HALAMAN PARKIR)",
+     "stream": "",
+     "lat": -8.657795,
+     "lon": 116.528509,
+     "tipe": "hls",
+     "kategori": "pengadilan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=badilag-liveapp-439096327626228580059407"
+    },
+    {
+     "nama": "PA. SELONG - PTSP",
+     "lokasi": "PA. SELONG (PTSP)",
+     "stream": "",
+     "lat": -8.642,
+     "lon": 116.523668,
+     "tipe": "hls",
+     "kategori": "pengadilan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=badilag-liveapp-627576478102247792244575"
     },
     {
      "nama": "PA. SELONG - RUANG TUNGGU SIDANG",
@@ -65799,17 +66192,6 @@
      "kategori": "jalan",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=sintang-simpang-pertanian-lampu-lalu-lintas"
-    },
-    {
-     "nama": "Simpang SMA 1",
-     "lokasi": "Jl. Raden Kusno, Terusan, Mempawah Hilir, Kabupaten Mempawah, Kalimantan Barat",
-     "stream": "",
-     "lat": -0.363489,
-     "lon": 108.942017,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=mempawah-simpang-sma-1"
     },
     {
      "nama": "Tugu Bank BI Jam",
@@ -66911,6 +67293,17 @@
      "tautan": "https://cctvnusantara.com/embed?cam=banjarbaru-a1-spbu-simpang-4"
     },
     {
+     "nama": "A2 Ulin Simpang 4",
+     "lokasi": "Kota Banjarbaru, Kalimantan Selatan",
+     "stream": "",
+     "lat": -3.443152,
+     "lon": 114.848332,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": "Diskominfo Kota Banjarbaru",
+     "tautan": "https://cctvnusantara.com/embed?cam=banjarbaru-a2_simpang4_arah_sungai_ulin"
+    },
+    {
      "nama": "A3 PTZ SIMPANG 4",
      "lokasi": "A3 PTZ SIMPANG 4",
      "stream": "",
@@ -66933,6 +67326,28 @@
      "tautan": "https://cctvnusantara.com/embed?cam=banjarbaru-arah-dispenduk-pangeran-antasari"
     },
     {
+     "nama": "ARAH GERBANG ULM",
+     "lokasi": "ARAH GERBANG ULM",
+     "stream": "",
+     "lat": -3.443115,
+     "lon": 114.844973,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=banjarbaru-arah-gerbang-ulm"
+    },
+    {
+     "nama": "ARAH PURNAMA ULM",
+     "lokasi": "ARAH PURNAMA ULM",
+     "stream": "",
+     "lat": -3.443126,
+     "lon": 114.8452,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=banjarbaru-arah-purnama-ulm"
+    },
+    {
      "nama": "Arah Museum",
      "lokasi": "Kota Banjarbaru, Kalimantan Selatan",
      "stream": "",
@@ -66953,6 +67368,17 @@
      "kategori": "jalan",
      "sumber": "Diskominfo Kota Banjarbaru",
      "tautan": "https://cctvnusantara.com/embed?cam=banjarbaru-b2_arah_cempaka"
+    },
+    {
+     "nama": "BALAI KOTA ARAH MURDJANI",
+     "lokasi": "BALAI KOTA ARAH MURDJANI",
+     "stream": "",
+     "lat": -3.43908922,
+     "lon": 114.83096302,
+     "tipe": "hls",
+     "kategori": "kota",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=banjarbaru-balai-kota-arah-murdjani"
     },
     {
      "nama": "BUNDARAN KAMARATIH GERAI PELAYANAN ARAH JALAN ANGKASA",
@@ -66999,6 +67425,17 @@
      "tautan": "https://cctvnusantara.com/embed?cam=banjarbaru-bundaran_stm"
     },
     {
+     "nama": "C2 BANJARMASIN SIMPANG 4",
+     "lokasi": "C2 BANJARMASIN SIMPANG 4",
+     "stream": "",
+     "lat": -3.443161,
+     "lon": 114.847052,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=banjarbaru-c2-banjarmasin-simpang-4"
+    },
+    {
      "nama": "C3 PTZ SIMPANG 4",
      "lokasi": "C3 PTZ SIMPANG 4",
      "stream": "",
@@ -67030,6 +67467,17 @@
      "kategori": "jalan",
      "sumber": "Diskominfo Kota Banjarbaru",
      "tautan": "https://cctvnusantara.com/embed?cam=banjarbaru-pertigaan_kebun_karet"
+    },
+    {
+     "nama": "D2 Martapura Simpang 4",
+     "lokasi": "Kota Banjarbaru, Kalimantan Selatan",
+     "stream": "",
+     "lat": -3.442498,
+     "lon": 114.847785,
+     "tipe": "hls",
+     "kategori": "jalan",
+     "sumber": "Diskominfo Kota Banjarbaru",
+     "tautan": "https://cctvnusantara.com/embed?cam=banjarbaru-d2_arah_martapura"
     },
     {
      "nama": "DEPAN G.BHAYANGKARA",
@@ -67632,28 +68080,6 @@
      "kategori": "jalan",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=atcs-bjm-simpang_sutoyo_jafri_zam_zam"
-    },
-    {
-     "nama": "Simpang Veteran - Gatot",
-     "lokasi": "Simpang Veteran - Gatot",
-     "stream": "",
-     "lat": -3.3279622,
-     "lon": 114.6202345,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=atcs-bjm-simpang_veteran_gatot"
-    },
-    {
-     "nama": "U-Turn A Yani KM 2",
-     "lokasi": "U-Turn A Yani KM 2",
-     "stream": "",
-     "lat": -3.3194,
-     "lon": 114.5908,
-     "tipe": "hls",
-     "kategori": "jalan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=atcs-bjm-u_turn_a_yani_km_2"
     },
     {
      "nama": "U-Turn Jalan A Yani KM 5",
@@ -71930,39 +72356,6 @@
      "tautan": "https://cctvnusantara.com/embed?cam=badilag-liveapp-948100961858359300987787"
     },
     {
-     "nama": "PA. SELAYAR - KANTIN/MUSHOLA/HALAMAN PARKIR",
-     "lokasi": "PA. SELAYAR (Kabupaten Kepulauan Selayar)",
-     "stream": "",
-     "lat": -6.10463,
-     "lon": 120.472164,
-     "tipe": "hls",
-     "kategori": "pengadilan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=badilag-liveapp-120393693485372482081637"
-    },
-    {
-     "nama": "PA. SELAYAR - PTSP",
-     "lokasi": "PA. SELAYAR (Kabupaten Kepulauan Selayar)",
-     "stream": "",
-     "lat": -6.093,
-     "lon": 120.47453,
-     "tipe": "hls",
-     "kategori": "pengadilan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=badilag-liveapp-736080820707282372671158"
-    },
-    {
-     "nama": "PA. SELAYAR - RUANG TUNGGU SIDANG",
-     "lokasi": "PA. SELAYAR (Kabupaten Kepulauan Selayar)",
-     "stream": "",
-     "lat": -6.096934,
-     "lon": 120.482115,
-     "tipe": "hls",
-     "kategori": "pengadilan",
-     "sumber": null,
-     "tautan": "https://cctvnusantara.com/embed?cam=badilag-liveapp-357590404784043685595738"
-    },
-    {
      "nama": "PA. SENGKANG - KANTIN/MUSHOLA/HALAMAN PARKIR",
      "lokasi": "PA. SENGKANG (Kabupaten Wajo)",
      "stream": "https://pasengkang.cctvbadilag.my.id/307513PASENGKANG/play.html?name=911681071408138856359176",
@@ -72831,6 +73224,28 @@
      "kategori": "pengadilan",
      "sumber": null,
      "tautan": "https://cctvnusantara.com/embed?cam=badilag-liveapp-861099246036880240329456"
+    },
+    {
+     "nama": "PTA KENDARI - KANTIN/MUSHOLA/HALAMAN PARKIR",
+     "lokasi": "PTA KENDARI (KANTIN/MUSHOLA/HALAMAN PARKIR)",
+     "stream": "https://ptakendari.cctvbadilag.my.id/576253PTAKENDARI/play.html?name=144383924398410308583990",
+     "lat": -3.9663,
+     "lon": 122.509206,
+     "tipe": "iframe",
+     "kategori": "pengadilan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=badilag-liveapp-144383924398410308583990"
+    },
+    {
+     "nama": "PTA KENDARI - PTSP",
+     "lokasi": "PTA KENDARI (PTSP)",
+     "stream": "https://ptakendari.cctvbadilag.my.id/576253PTAKENDARI/play.html?name=578532769301133183176313",
+     "lat": -3.963365,
+     "lon": 122.51637,
+     "tipe": "iframe",
+     "kategori": "pengadilan",
+     "sumber": null,
+     "tautan": "https://cctvnusantara.com/embed?cam=badilag-liveapp-578532769301133183176313"
     }
    ]
   },
